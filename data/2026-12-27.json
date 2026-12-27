@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-27",
+  "generated": "2026-12-27T06:26:01-05:00",
+  "lede": "A quiet holiday Sunday: markets hit fresh records before the Christmas close even as the Fed's December hike and minutes still loom. GPT-6.3 Astra and a new AI-agent alliance are still rippling, and Quanta's year-end math wildcard is excellent.",
+  "snapshot": [
+    {"label": "S&P 500", "value": "7,430.93", "note": "Thu close (Dec 24) · +0.7%", "url": "https://finance.yahoo.com/news/stock-market-today-dec-26-224918688.html"},
+    {"label": "10-yr Treasury", "value": "5.03%", "note": "Dec 24 · roughly flat", "url": "https://www.briefs.co/news/treasuries-steady-as-investors-chew-on-hotter-than-expected/"},
+    {"label": "Next up · Fri Jan 8", "value": "Jobs report", "note": "December data · 8:30am ET"}
+  ],
+  "sections": [
+    {"key": "lead", "items": [
+      {
+        "id": "fed-closes-volatile-year-hike",
+        "title": "The Fed closes a volatile year with a second hike; minutes due before year-end",
+        "url": "https://www.brecorder.com/news/40454550",
+        "format": "read",
+        "source": "Business Recorder (Reuters)",
+        "meta": "Wall St Week Ahead wrap",
+        "gist": "Fed hiked again in December; minutes due this week before a thin year-end close.",
+        "summary": "The Fed raised its policy rate to 4.25% on Dec 10, its second hike of 2026, after a rough month that briefly erased the Dow's full-year gain. Markets have since recovered to fresh records, but minutes from the Dec 8-9 meeting are due before year-end.",
+        "why": "Sets the terms for markets and for Chair Warsh's credibility heading into 2027 — this week's minutes shape how the year opens.",
+        "deeper": [
+          "Fed raised its rate to 4.25% on Dec 10 — its second 2026 hike — with new projections pointing to more increases in 2027.",
+          "The S&P 500 briefly fell under 7,000 and the Dow gave back its entire 2026 gain earlier in December, the worst start to the month since 1980, before rebounding to records by Dec 24.",
+          "Inflation remains well above the Fed's 2% target heading into 2027.",
+          "Several markets close early or shut from Thursday for the New Year holiday, so trading stays thin."
+        ],
+        "related": [
+          {"title": "DevDiscourse: Investors eye Fed minutes to close out volatile US stocks year", "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"},
+          {"title": "Politico: Inflation remains well above Fed target", "url": "https://politicalwire.com/2026/12/23/inflation-remains-well-above-fed-target/"},
+          {"title": "Market Vitals: Three days undid a month of selling", "url": "https://buttondown.com/shumway/archive/three-days-undid-a-month-of-selling/"}
+        ]
+      },
+      {
+        "id": "gpt-63-astra-ships-willison",
+        "title": "OpenAI ships GPT-6.3 Astra; Simon Willison calls it a beast",
+        "url": "https://simonwillison.net/2026/dec/11/gpt-63-astra/",
+        "format": "read",
+        "source": "Simon Willison",
+        "meta": "Dec 11 · link post",
+        "gist": "OpenAI's last big 2026 model ships with native audio/video; early reviews are strong.",
+        "summary": "OpenAI released GPT-6.3 Astra on Dec 11, its flagship model with native audio and video understanding. Willison's hands-on follow-up (Dec 13) found it strong at 2D animation and 3D modeling and made the rounds on Hacker News.",
+        "why": "The model actually worth trying this week — builders are already shipping real things with it, and it topped Hacker News.",
+        "deeper": [
+          "Astra costs roughly 4,000 more output tokens per task than GPT-6.2 for about a 2-point benchmark gain, per Willison's first read.",
+          "His follow-up post, 'astra is a beast' (Dec 13), hit #1 on Hacker News with 919 points — it built a 30-second narrated animated video and upgraded his Battle Drones game.",
+          "OpenAI says video-analysis cost dropped from $5.11 to $0.26 per task versus the prior Astra version.",
+          "Other reviewers (Every, Will Francis) are more mixed — real coding gains, inconsistent results elsewhere, and premium pricing."
+        ],
+        "related": [
+          {"title": "Simon Willison: astra is a beast", "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"},
+          {"title": "Every: GPT-6.3 Astra is good, that's still not enough", "url": "https://every.to/p/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough"},
+          {"title": "Will Francis's GPT-6.3 Astra review", "url": "https://willfrancis.com/gpt-6-3-astra-review/"}
+        ]
+      }
+    ]},
+    {"key": "markets", "items": [
+      {
+        "id": "stocks-records-thin-holiday-trade",
+        "title": "Stocks closed at fresh records before the holiday, in thin trading",
+        "url": "https://finance.yahoo.com/news/stock-market-today-dec-26-224918688.html",
+        "format": "read",
+        "source": "Yahoo Finance",
+        "gist": "S&P 500 and Nasdaq hit records Thursday; markets were shut Friday for Christmas.",
+        "summary": "The S&P 500 rose 0.7% to 7,430.93 and the Nasdaq rose 0.6% to 25,187.15 in Thursday's session, the last before the Christmas closure. The S&P is up 8.6% year-to-date.",
+        "deeper": [
+          "S&P 500: +1.8% for the week, +8.6% year-to-date as of Thursday's close.",
+          "10-year Treasury yield held near 5.03%, roughly flat on the day."
+        ],
+        "related": [{"title": "Briefs.co: Treasuries steady as investors chew on hotter-than-expected data", "url": "https://www.briefs.co/news/treasuries-steady-as-investors-chew-on-hotter-than-expected/"}]
+      },
+      {
+        "id": "oil-swings-supply-glut-dollar",
+        "title": "Oil whipsawed in December between supply-glut fears and a stronger dollar",
+        "url": "https://www.businesstoday.com.my/2026/12/10/oil-faces-double-pressure-from-supply-glut-and-stronger-us-dollar/",
+        "format": "read",
+        "source": "Reuters via Business Today",
+        "gist": "Brent fell 7.5% one week, then crude rebounded about 5% the next.",
+        "summary": "Brent fell roughly 7.5% the week of Dec 7-11 to $84.77, its lowest settle since August, on oversupply and a stronger dollar after the Fed's hike. It rebounded about 5% the following week, with WTI settling at $81.25 on Dec 18.",
+        "deeper": [
+          "A stronger dollar after the Fed's December hike made oil pricier for buyers using other currencies.",
+          "Supply gluts and rising US inventories remain the dominant theme heading into 2027."
+        ],
+        "related": [{"title": "Kalkine: Crude oil market update", "url": "https://kalkine.com.au/news/commodities/crude-oil-market-update-can-supply-flows-offset-shipping-disruptions"}]
+      },
+      {
+        "id": "odd-lots-hatzius-snider-2027",
+        "title": "Odd Lots: Goldman's Hatzius and Snider on what 2027 holds",
+        "url": "https://podscan.fm/podcasts/3975525",
+        "format": "listen",
+        "source": "Bloomberg Odd Lots",
+        "meta": "Dec 18 · guests: Jan Hatzius & Ben Snider",
+        "gist": "Goldman's top economist and equity strategist on growth, inflation and cooling AI capex.",
+        "summary": "Goldman Sachs chief economist Jan Hatzius and chief US equity strategist Ben Snider joined the show's annual outlook episode. Snider argued slowing AI infrastructure spending will cool S&P 500 earnings growth after AI investment drove roughly half of 2026's gains.",
+        "deeper": [
+          "Hatzius: the environment feels fragile, but a lack of major private-sector financial imbalances gives 2027 some cushion.",
+          "Snider flagged hyperscaler capex and fiscal deficits as the main risks to watch."
+        ]
+      }
+    ]},
+    {"key": "ai", "items": [
+      {
+        "id": "interoperable-context-anthropic-absent",
+        "title": "Nvidia, Microsoft, OpenAI and Notion launch an AI-agent interoperability push — without Anthropic",
+        "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+        "format": "read",
+        "source": "SiliconANGLE",
+        "meta": "Dec 7",
+        "gist": "A new working group wants agents to swap skills and context across providers; Anthropic isn't in it.",
+        "summary": "Nvidia, Microsoft, OpenAI and Notion announced the Interoperable Context initiative on Dec 7, aiming to let AI agents move skills, plugins and context between providers. It builds on four existing standards — including Anthropic's own Model Context Protocol — but Anthropic itself isn't a member.",
+        "deeper": [
+          "The letter names no new spec, timeline, roadmap or governance plan — it's a statement of intent, not a finished standard.",
+          "Some commentators worry the framework could create new lock-in once enterprises wire workflows and permissions into it."
+        ],
+        "related": [{"title": "ITPro: Nvidia, OpenAI, and Microsoft team up on agent interoperability consortium", "url": "https://itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium"}]
+      },
+      {
+        "id": "minimax-m4-non-nvidia-chips",
+        "title": "MiniMax ships M4, a frontier model built for non-Nvidia chips",
+        "url": "https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+        "format": "read",
+        "source": "VentureBeat",
+        "meta": "Dec 3",
+        "gist": "A 2.74T-parameter Chinese model tuned for Huawei's Ascend chips; open weights coming later.",
+        "summary": "MiniMax launched M4 on Dec 3 via API: a 2.74-trillion-parameter multimodal mixture-of-experts model with a 1M-token context window, optimized for Huawei's Ascend chips rather than Nvidia's. Open weights aren't out yet — MiniMax says they're coming after safety review.",
+        "deeper": [
+          "MiniMax claims higher throughput and lower latency on Ascend chips, though that's untested independently.",
+          "It landed the same week Alibaba open-sourced Qwen4-35B-A3B (Apache 2.0, 1M-token context) — a busy December for Chinese open models."
+        ]
+      }
+    ]},
+    {"key": "startups", "items": [
+      {
+        "id": "yc-2027-demo-day-application-dates",
+        "title": "Y Combinator sets its 2027 application and Demo Day dates",
+        "url": "https://www.ycombinator.com/blog/2026-demo-days",
+        "format": "read",
+        "source": "Y Combinator",
+        "gist": "Spring 2027 applications open Feb 15; four Demo Days are now locked in.",
+        "summary": "YC published its 2027 calendar: Spring applications due Feb 15, Summer due Apr 26, with Demo Days set for Mar 24 (Winter), Jun 16 (Spring), Sep 8 (Summer) and Nov 19 (Fall).",
+        "deeper": ["YC is now running a four-batch-a-year cadence."]
+      },
+      {
+        "id": "beacon-health-first-engineer-story",
+        "title": "How Steven Basart forced his way into Beacon Health and became its first engineer",
+        "url": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer",
+        "format": "read",
+        "source": "Y Combinator blog",
+        "meta": "Nov 25 · by Ryan Choi",
+        "gist": "A founder-essay on persistence: talking your way into a startup's first engineering seat.",
+        "summary": "YC's blog profiles Steven Basart, who co-founded a nonprofit and went through a YC batch before pushing his way into becoming Beacon Health's first engineer. Beacon Health builds AI agents for primary care and came out of YC's Winter 2026 batch.",
+        "related": [{"title": "YC: How Daniel Zeltser cold-emailed his way to employee #2 at Beacon Health", "url": "https://www.ycombinator.com/blog/how-daniel-zeltser-cold-emailed-his-way-to-employee-2-at-beacon-health"}]
+      }
+    ]},
+    {"key": "business", "items": [
+      {
+        "id": "acquired-lego-episode",
+        "title": "Acquired's LEGO episode: one product, an entire system",
+        "url": "https://podcasts.apple.com/us/podcast/lego/id1050462261?i=1000806095592",
+        "format": "listen",
+        "source": "Acquired",
+        "meta": "Dec 7 · 4h 1m · S20E4",
+        "gist": "How LEGO became the world's biggest toy company on the strength of one interlocking system.",
+        "summary": "Ben Gilbert and David Rosenthal's deep dive into LEGO covers how the company built the world's largest toy business around a single product system that everything else plugs into."
+      },
+      {
+        "id": "bcg-ai-index-nearly-half-companies",
+        "title": "BCG: nearly half of big companies now see real returns from AI",
+        "url": "https://www.bcg.com/weekly-brief-pdf-2026-310.pdf",
+        "format": "read",
+        "source": "Boston Consulting Group",
+        "meta": "Dec 16",
+        "gist": "Up from 5% a year ago — BCG's year-end AI survey shows a sharp jump in real value capture.",
+        "summary": "BCG's Applied AI Index, based on 1,330 CxOs, finds nearly half of large companies now capture meaningful AI value, versus just 5% in last year's survey. A further 41% are scaling AI and outperforming, with 1.8x the shareholder returns of laggards.",
+        "deeper": ["BCG's advice for 2027: pick priorities that build durable advantage, track returns against the P&L, and scale what works."]
+      },
+      {
+        "id": "economist-big-company-advantage",
+        "title": "The Economist: why it's never been better to be a big company",
+        "url": "https://thenightly.com.au/business/the-economist-why-it-has-never-been-better-to-be-a-big-company-c-18826740",
+        "format": "read",
+        "source": "The Economist (via The Nightly)",
+        "gist": "AI and Trump-era upheaval are tilting the field toward corporate giants, for now.",
+        "summary": "The Economist argues that the disruption from AI and Trump-era policy is currently favoring the largest companies, which have the capital and scale to absorb and exploit both."
+      }
+    ]},
+    {"key": "wildcard", "items": [
+      {
+        "id": "quanta-year-mathematics-changed-forever",
+        "title": "The year mathematics changed forever",
+        "url": "https://www.quantamagazine.org/videos/the-year-mathematics-changed-forever/",
+        "format": "watch",
+        "source": "Quanta Magazine",
+        "meta": "Dec 21 video · companion article Dec 23",
+        "gist": "2026 was the year AI started cracking some of math's oldest, hardest open problems.",
+        "summary": "Quanta's year-end feature covers how AI systems made serious progress this year on problems tied to the Riemann hypothesis, the Navier-Stokes equations, and a Yang-Mills-adjacent result, plus a disproof that upends assumptions underlying P vs NP.",
+        "deeper": [
+          "Dec 21: a disproof tied to a flagship hypothesis upends core assumptions about how hard computational problems really are.",
+          "Dec 9: AI helps partly solve the Yang-Mills Millennium Problem in quantum field theory.",
+          "Dec 11: an 'AI avalanche' resolves open questions across several areas of math since early December."
+        ],
+        "related": [{"title": "Quanta: The Year Mathematics Changed Forever (article)", "url": "https://quantamagazine.org/the-year-mathematics-changed-forever-20261223"}]
+      }
+    ]}
+  ],
+  "radar": [
+    {"when": "Thu Jan 1", "what": "New Year's Day — US markets closed"},
+    {"when": "Fri Jan 8", "what": "December jobs report, 8:30am ET"},
+    {"when": "Wed Jan 13", "what": "December CPI, 8:30am ET"}
+  ]
+}
