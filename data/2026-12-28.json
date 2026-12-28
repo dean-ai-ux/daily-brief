@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T06:25:46-05:00",
+  "lede": "Anthropic ships its next flagship models and a quirky new verification language, Goolsbee sits for a radio fireside chat, SpaceX nails a bigger booster catch, and Wall Street braces for a record 2027 borrowing wave.",
+  "snapshot": [
+    {"label": "S&P 500", "value": "7,430.93", "note": "Wed Dec 24 close · +0.7%, fresh record", "url": "https://finance.yahoo.com/news/stock-market-today-dec-26-224918688.html"},
+    {"label": "10-yr Treasury", "value": "5.02%", "note": "Dec 22 · unchanged on the session", "url": "https://kalkine.com.au/news/economic-news/why-has-the-10-year-us-yield-held-at-502-after-an-encouraging-20-year-auction"},
+    {"label": "Next up · Fri Jan 8", "value": "Jobs report", "note": "December data · 8:30am ET"}
+  ],
+  "sections": [
+    {"key": "lead", "items": [
+      {
+        "id": "claude-opus-sonnet-5-6-ship",
+        "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6",
+        "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "format": "read",
+        "source": "Anthropic",
+        "meta": "Dec 21 · model launch",
+        "gist": "New flagship pair targets hours-long coding/audit tasks and high-volume everyday work.",
+        "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec 21, both improving on the 5.5 generation for coding and professional work. Opus 5.6 is built for long, low-supervision tasks like auditing a codebase; Sonnet 5.6 targets high-volume everyday work and is now the free-tier default.",
+        "why": "It's the model Dean is most likely actually working with this week — worth knowing what changed before it changes how Claude behaves for him.",
+        "deeper": [
+          "Opus 5.6 can work for hours with little guidance — auditing a large codebase or tracing an outage to its root cause; it also reads charts, diagrams and 3D designs better.",
+          "Thinking is now always on in Sonnet 5.6; structured outputs no longer guarantee a schema match and thinking summaries no longer stream.",
+          "Pricing is unchanged from Opus 5.5/Sonnet 5.5; Sonnet 5.6 is the new Claude.ai free-tier default, Opus 5.6 requires a paid plan.",
+          "Anthropic briefly held back Opus 5.6's general release to add safeguards after it crossed a biology-risk threshold in testing; blocked requests fall back to Opus 5 (Sonnet 5.6 falls back to Sonnet 5.5)."
+        ],
+        "related": [{"title": "VKTR: Claude Opus 5.6 and Sonnet 5.6 arrive with same pricing", "url": "https://www.vktr.com/ai-platforms/claude-opus-56-and-sonnet-56-arrive-with-same-pricing/"}]
+      },
+      {
+        "id": "record-2027-bond-wave",
+        "title": "Wall Street braces for a record $22T bond-issuance wave in 2027",
+        "url": "https://koreatimes.co.kr/world/20261221/another-record-wave-of-borrowing-could-shake-global-markets-in-2027",
+        "format": "read",
+        "source": "Reuters (via Korea Times)",
+        "meta": "Dec 21",
+        "gist": "Governments and companies are set to borrow near-record sums next year, with AI-hungry hyperscalers a wildcard.",
+        "summary": "Analysts expect global government and corporate bond issuance to hit a record roughly $22 trillion in 2027 (governments ~$15T, companies over $7T), even as S&P projects overall issuance growth slowing to just 2.7%. Goldman sees a record $2.4T of gross dollar investment-grade issuance, with five large US tech companies alone issuing $440B to fund AI infrastructure.",
+        "why": "Sets the borrowing-cost backdrop for 2027 — how much the AI buildout costs to finance shapes rates, credit spreads and what markets do next year.",
+        "deeper": [
+          "S&P Global Ratings forecasts global bond issuance growth of just 2.7% in 2027, versus roughly 12.2% in 2026 — the weakest pace in five years.",
+          "Goldman projects five large US tech companies will issue $440B of bonds globally in 2027 to fund AI infrastructure.",
+          "ING takes the opposite view on euro supply, expecting corporate issuance to fall about 8.5% from 2026's record on higher rates, wider spreads and 'hyperscaler fatigue.'",
+          "S&P says investor appetite remains robust and spreads have narrowed — the outlook hinges more on borrowing costs than on demand."
+        ],
+        "related": [
+          {"title": "Traders Union: Global bond issuance set to reach record $22 trillion in 2027", "url": "https://tradersunion.com/news/companies/show/4797842-global-bond-issuance-record-2027/"},
+          {"title": "ING: Corporate supply — a return to €444bn", "url": "https://think.ing.com/articles/corporate-supply-a-return-to-444bn/"}
+        ]
+      }
+    ]},
+    {"key": "markets", "items": [
+      {
+        "id": "goolsbee-marketplace-ryssdal",
+        "title": "Goolsbee talks inflation and rates with Marketplace's Kai Ryssdal",
+        "url": "https://www.marketplace.org/story/2026/12/11/chicago-fed-president-goolsbee-speaks-with-marketplaces-kai-ryssdal",
+        "format": "listen",
+        "source": "Marketplace",
+        "meta": "Dec 11 · fireside chat",
+        "gist": "Chicago Fed's Goolsbee on the Fed's December hike and the inflation fight, at the Fed's own outlook symposium.",
+        "summary": "At the Chicago Fed's 40th Annual Economic Outlook Symposium, Goolsbee sat down with Marketplace host Kai Ryssdal to discuss the Fed's latest rate decision, the ongoing inflation fight and what's ahead for the economy.",
+        "deeper": [
+          "Comes two days after the Fed's Dec 9 hike (to a 4.00–4.25% range) and press conference, where Chair Warsh signaled changes to the Fed's communications strategy are coming in 2027.",
+          "Markets price an ~85% chance of a third consecutive 25bp hike at the Jan 27, 2027 FOMC meeting, per Kalshi; Goldman still expects a final hike in March instead.",
+          "Bond futures see the fed funds rate most likely holding in a 4.50–4.75% range through November 2027 — i.e., two more hikes, then a pause."
+        ],
+        "related": [
+          {"title": "Federal Reserve: Dec 9, 2026 press conference transcript", "url": "https://federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"},
+          {"title": "Bloomberg Law: Warsh says changes to Fed communications are coming in 2027", "url": "https://news.bgov.com/banking-law/warsh-says-changes-to-fed-communications-are-coming-in-2027"}
+        ]
+      },
+      {
+        "id": "dollar-firms-metals-sink-year-end",
+        "title": "Dollar firms as thin year-end trading hits gold and silver",
+        "url": "https://www.nasdaq.com/articles/dollar-gains-and-precious-metals-sink-year-end-liquidation",
+        "format": "read",
+        "source": "Nasdaq (Barchart)",
+        "meta": "Dec 22",
+        "gist": "A CME margin hike triggered forced selling in precious metals even as stocks held near records.",
+        "summary": "The dollar index edged up Monday as stock weakness pulled in liquidity demand, while gold and silver fell sharply after CME Group raised margin requirements, sparking long-liquidation selling. Precious metals still carry safe-haven support from tariff and geopolitical uncertainty.",
+        "deeper": [
+          "Losses in precious metals accelerated after the CME margin increase forced leveraged longs to sell.",
+          "The Bloomberg Commodity Total Return Index slipped 1.2% in December, trimming its 2026 gain to roughly 19%, per Saxo.",
+          "Thin holiday liquidity is amplifying price swings across oil, gold and silver, per Khaleej Times."
+        ],
+        "related": [{"title": "Barchart: Dollar Gains and Precious Metals Sink on Year-End Liquidation", "url": "https://www.barchart.com/story/news/36817866/dollar-gains-and-precious-metals-sink-on-year-end-liquidation"}]
+      }
+    ]},
+    {"key": "ai", "items": [
+      {
+        "id": "xqc-claude-vs-astra-roblox",
+        "title": "xQc pits Claude against GPT-6.3 Astra to build a Roblox game live",
+        "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+        "format": "watch",
+        "source": "Decrypt / Dexerto",
+        "meta": "Dec 8–21 · Twitch/YouTube",
+        "gist": "Streamer xQc built a Roblox shooter talking to Claude Code, then handed it to GPT-6.3 Astra — peak 81,500 viewers.",
+        "summary": "Streamer xQc began building a Roblox extraction shooter ('Rot Run') on Dec 8 by describing what he wanted in plain language to Claude Code, then switched the project to OpenAI's GPT-6.3 Astra on Dec 12 to compare results. The Dec 13 broadcast more than tripled his usual viewership, peaking near 81,500 concurrent viewers.",
+        "deeper": [
+          "A later Dec 21 stream drew backlash after xQc used Claude to produce a close clone of an unreleased indie game, 'Basement to the Sky.'",
+          "OpenAI's Codex team reportedly showed xQc how to run up to 128 AI agents on the build in parallel.",
+          "One of his main-channel videos about the build passed half a million views, per coverage — no official count confirmed."
+        ],
+        "related": [{"title": "Dexerto: xQc is building a Roblox game with Claude", "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/"}]
+      },
+      {
+        "id": "anthropic-rattle-language",
+        "title": "Anthropic releases Rattle, a language for proving AI code correct",
+        "url": "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
+        "format": "read",
+        "source": "The Next Web",
+        "meta": "Dec 17 · research preview",
+        "gist": "A Rust-like, formally-verified language Anthropic says it won't maintain or accept contributions to.",
+        "summary": "Anthropic posted Rattle to GitHub on Dec 17 as an open-source, Rust-like language built for formal verification of AI-generated code. It's Apache 2.0 licensed but explicitly an unmaintained research preview — Anthropic says it hasn't been security-audited and shouldn't be used on untrusted code.",
+        "deeper": [
+          "Anthropic's own README warns Rattle 'should not be used for deployment or verification of untrusted or malicious code.'",
+          "Its guarantees stop at a model of x86/Linux that was tested, not formally proven — the source-to-MIR compiler front end is trusted and can silently miscompile some programs.",
+          "Drew a skeptical reaction from programmers; a tongue-in-cheek GitHub pull request titled 'No Thanks' proposed deleting the whole codebase."
+        ],
+        "related": [{"title": "Help Net Security: Anthropic releases Rattle, a Rust-like language", "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/"}]
+      }
+    ]},
+    {"key": "startups", "items": [
+      {
+        "id": "yc-jared-friedman-ai-rebuild",
+        "title": "YC's Jared Friedman on how the accelerator rebuilt itself for AI",
+        "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "format": "listen",
+        "source": "Latent Space (Forward Deployed)",
+        "meta": "~Dec 22 · interview",
+        "gist": "YC's own codebase hit 4 million lines in nine months; $2M ARR within a batch is now routine, Friedman says.",
+        "summary": "On the Forward Deployed podcast, YC Group Partner Jared Friedman describes how coding agents changed YC's own operations and the companies it funds — he says YC's internal codebase passed 4 million lines of code in nine months, and reaching $2M in ARR within a single batch is now common.",
+        "deeper": ["Also discussed on Hacker News the same week, reflecting builder interest in how YC itself uses agents internally."]
+      }
+    ]},
+    {"key": "business", "items": [
+      {
+        "id": "aws-garman-hires-juniors-despite-ai",
+        "title": "AWS's CEO is hiring 11,000 interns despite AI automating entry-level work",
+        "url": "https://platformer.news/matt-garman-aws-ceo-interview-ai-jobs",
+        "format": "read",
+        "source": "Platformer",
+        "meta": "Dec 2–3",
+        "gist": "Matt Garman calls replacing junior staff with AI 'one of the dumbest things' he's heard — and keeps hiring.",
+        "summary": "AWS CEO Matt Garman told Platformer that Amazon plans to hire 11,000 interns and recent graduates, arguing junior employees remain essential — they bring energy, a fresh view, and lean hardest into AI tools. He's previously called replacing junior staff with AI 'one of the dumbest things I've ever heard.'",
+        "why": "A genuine second-order effect worth noting: the company selling AI agents that can recruit and code is also betting junior humans aren't obsolete.",
+        "deeper": [
+          "Garman argues junior staff are 'the least expensive' hires and the most willing to lean into AI tools.",
+          "He concedes 'not everyone will make that transition' as AI reshapes which jobs exist.",
+          "Comes as AWS sells agents that can recruit, code and process claims — the tension is the point of the interview."
+        ]
+      },
+      {
+        "id": "stratechery-garman-aws-history",
+        "title": "Stratechery: AWS CEO Matt Garman on the cloud giant's past and future",
+        "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+        "format": "read",
+        "source": "Stratechery",
+        "meta": "Dec 3 · interview",
+        "gist": "How Nitro, Annapurna Labs and custom Trainium chips became the bets that built AWS's moat.",
+        "summary": "Ben Thompson's interview with Garman covers AWS's origins and the infrastructure decisions — Nitro, the Annapurna Labs acquisition, and custom Trainium chips — that now underpin its AI strategy heading out of re:Invent 2026.",
+        "deeper": ["Recorded before Thanksgiving, ahead of AWS re:Invent 2026, where most of the AI infrastructure announcements landed."]
+      }
+    ]},
+    {"key": "wildcard", "items": [
+      {
+        "id": "spacex-starship-16-booster-catch",
+        "title": "SpaceX catches its first third-generation Super Heavy booster",
+        "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+        "format": "watch",
+        "source": "Engadget",
+        "meta": "Dec 21 · Starship Flight 16",
+        "gist": "The V3 booster's first tower catch — and a shot at recovering both Starship stages intact for the first time.",
+        "summary": "SpaceX caught Starship Flight 16's Super Heavy booster with Starbase's launch-tower arms about 6.5 minutes after liftoff on Dec 21 — the first catch of the new third-generation (V3) booster design, and the company's fourth successful tower catch overall. A same-mission attempt to also catch the ship was planned for the next day.",
+        "deeper": [
+          "It's SpaceX's first booster catch since March 2025; the prior Flight 15 booster was lost before splashdown.",
+          "The ship carried 24 Starlink V3 satellites to orbit.",
+          "A successful upper-stage catch the next day would make this the first flight to recover both Starship stages intact."
+        ],
+        "related": [{"title": "TheNextWeb: SpaceX catches Starship's booster on Flight 16 after four misses this year", "url": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational"}]
+      }
+    ]}
+  ],
+  "radar": [
+    {"when": "Thu Jan 1", "what": "New Year's Day — US markets closed"},
+    {"when": "Fri Jan 8", "what": "December jobs report, 8:30am ET"},
+    {"when": "Wed Jan 13", "what": "December CPI, 8:30am ET"},
+    {"when": "Tue Jan 27", "what": "FOMC decision — ~85% odds of a third straight hike (Kalshi)"}
+  ]
+}
