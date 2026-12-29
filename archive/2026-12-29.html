@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Brief · Tue Dec 29</title>
+  <meta name="description" content="Dean's daily brief: what matters this morning, and what to read, listen to and watch.">
+  <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#efeeeb" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Brief">
+  <link rel="manifest" href="../manifest.json">
+  <link rel="icon" href="../icon-512.png">
+  <link rel="apple-touch-icon" href="../icon-180.png">
+  <script>document.documentElement.classList.add('js')</script>
+  <style>
+    /* A bento desk of glass folders. Hover a folder and its files rise out of the top;
+       click it to open the folder as a sheet of paper you can read. */
+    :root {
+      --desk: #efeeeb;
+      --dots: rgba(20, 20, 22, 0.07);
+      --paper: #ffffff;
+      --paper-2: #f6f5f3;
+      --ink: #141416;
+      --ink-2: rgba(20, 20, 22, 0.74);
+      --ink-3: rgba(20, 20, 22, 0.62);
+      --hair: rgba(20, 20, 22, 0.09);
+      --hair-2: rgba(20, 20, 22, 0.16);
+      --solid: #141416;
+      --solid-ink: #ffffff;
+      --glass-a: rgba(255, 255, 255, 0.30);
+      --glass-b: rgba(255, 255, 255, 0.80);
+      --glass-c: rgba(252, 252, 252, 0.95);
+      --back: linear-gradient(180deg, #f3f3f4 0%, #e3e3e6 100%);
+      --sheet-line: rgba(24, 24, 27, 0.09);
+      --rim-o: 1;
+      --shadow: rgba(16, 18, 24, 0.28);
+      --bar-bg: rgba(239, 238, 235, 0.86);
+      --scrim: rgba(12, 12, 14, 0.32);
+      --focus: #2f6bff;
+      --listen-bg: #fcefe1; --listen-ink: #8a4a10;
+      --watch-bg: #e8effb; --watch-ink: #24508f;
+      --sans: ui-sans-serif, system-ui, -apple-system, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+      --ease: cubic-bezier(.2, .8, .2, 1);
+      --spring: cubic-bezier(.34, 1.36, .5, 1);
+      --gutter: clamp(14px, 3.5vw, 36px);
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --desk: #0b0b0c;
+        --dots: rgba(255, 255, 255, 0.06);
+        --paper: #161618;
+        --paper-2: #1e1e21;
+        --ink: rgba(245, 245, 247, 0.92);
+        --ink-2: rgba(245, 245, 247, 0.72);
+        --ink-3: rgba(245, 245, 247, 0.60);
+        --hair: rgba(255, 255, 255, 0.08);
+        --hair-2: rgba(255, 255, 255, 0.15);
+        --solid: #f2f2f4;
+        --solid-ink: #111113;
+        --glass-a: rgba(20, 20, 22, 0.30);
+        --glass-b: rgba(16, 16, 18, 0.80);
+        --glass-c: rgba(12, 12, 14, 0.95);
+        --back: linear-gradient(180deg, #2a2a2e 0%, #121214 100%);
+        --sheet-line: rgba(255, 255, 255, 0.09);
+        --rim-o: 0.45;
+        --shadow: rgba(0, 0, 0, 0.6);
+        --bar-bg: rgba(11, 11, 12, 0.86);
+        --scrim: rgba(0, 0, 0, 0.6);
+        --listen-bg: rgba(255, 170, 90, 0.14); --listen-ink: #f3b77f;
+        --watch-bg: rgba(120, 160, 255, 0.15); --watch-ink: #a7c2ff;
+        color-scheme: dark;
+      }
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: var(--sans); color: var(--ink); line-height: 1.45;
+      background-color: var(--desk);
+      background-image: radial-gradient(var(--dots) 1.1px, transparent 1.4px);
+      background-size: 22px 22px;
+      overflow-x: hidden; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: inherit; -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+
+    /* ---- Top bar ---- */
+    .top {
+      position: sticky; top: 0; z-index: 30; padding-top: env(safe-area-inset-top);
+      background: var(--bar-bg); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--hair);
+    }
+    .top-row { max-width: 1280px; margin: 0 auto; padding: 10px var(--gutter); display: flex; align-items: center; gap: 12px; min-height: 56px; }
+    .brand { font-size: 16px; font-weight: 650; letter-spacing: -0.015em; }
+    .top-date { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
+    .spacer { flex: 1; }
+    .progress { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+    .progress-track { width: 56px; height: 3px; border-radius: 2px; background: var(--hair-2); overflow: hidden; }
+    .progress-bar { display: block; height: 100%; width: 0; background: var(--ink); transition: width .5s var(--ease); }
+    .ghost { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; color: var(--ink-2); }
+    .ghost:hover { background: var(--hair); }
+    .ghost svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 20px var(--gutter) calc(40px + env(safe-area-inset-bottom)); }
+    .latest-link { display: inline-block; margin-bottom: 14px; font-size: 13px; border-bottom: 1px solid var(--hair-2); }
+
+    /* ---- Bento ---- */
+    .bento { display: grid; gap: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(96px, auto); }
+    .cell { min-width: 0; }
+    .cell:not(.folder) { background: var(--paper); border: 1px solid var(--hair); border-radius: 20px; padding: 16px 18px; }
+    .cell-label { font-family: var(--mono); font-size: 10.5px; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
+    .cell-lede, .cell-stats, .cell-week, .card-lead, .card-wildcard { grid-column: span 2; }
+    .folder { grid-row: span 2; min-height: 214px; }
+    .card-lead { grid-row: span 5; }
+    @media (max-width: 699px) {
+      .bento .cell-stats { display: flex; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; }
+      .bento .cell-stats::-webkit-scrollbar { display: none; }
+      .bento .cell-stats .tile { flex: 0 0 44%; scroll-snap-align: start; }
+      .card-lead { grid-row: span 6; }
+      .card-lead .f-label { bottom: 24px; }
+      .f-label { left: 14px; right: 14px; bottom: 13px; }
+      .f-title { font-size: 15.5px; }
+      .f-teaser { font-size: 13px; }
+    }
+    .card-wildcard { order: 10; }
+
+    .lede { font-size: 16.5px; line-height: 1.5; text-wrap: pretty; }
+    .feedback-note { margin-top: 8px; font-size: 13px; color: var(--ink-3); }
+    .commute { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--hair); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+    .commute-label { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+    .fmt-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .fmt-btn {
+      min-height: 40px; padding: 0 14px 0 11px; border-radius: 12px; display: inline-flex; align-items: center; gap: 8px;
+      font-size: 14px; font-weight: 550; background: var(--paper-2); box-shadow: inset 0 0 0 1px var(--hair-2);
+      transition: transform .3s var(--spring);
+    }
+    .fmt-btn:hover { transform: translateY(-1px); }
+    .fmt-btn:active { transform: scale(.96); }
+    .fmt-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .fmt-btn--listen { background: var(--listen-bg); color: var(--listen-ink); box-shadow: none; }
+    .fmt-btn--watch { background: var(--watch-bg); color: var(--watch-ink); box-shadow: none; }
+    .fmt-count { font-family: var(--mono); font-size: 11.5px; font-weight: 400; opacity: .75; }
+
+    .cell-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 0; overflow: hidden; }
+    .tile { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; min-width: 0; }
+    .tile + .tile { border-left: 1px solid var(--hair); }
+    a.tile:hover { background: var(--paper-2); }
+    .tile-label { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tile-value { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1.2; white-space: nowrap; }
+    .tile-note { font-size: 12px; color: var(--ink-3); line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+    .week-list { list-style: none; display: flex; gap: 18px; overflow-x: auto; scrollbar-width: none; margin: 0 -18px; padding: 0 18px; }
+    .week-list::-webkit-scrollbar { display: none; }
+    .week-list li { flex: none; width: 200px; display: flex; flex-direction: column; gap: 2px; }
+    .week-when { font-family: var(--mono); font-size: 11.5px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+    .week-what { font-size: 13.5px; line-height: 1.38; color: var(--ink-2); }
+
+    /* ---- Folder: back + art, files in the pocket, frosted front ----
+       JS measures each folder and sets --ft (front top), --fh (front height) and --lift. */
+    .folder { --ft: 120px; --fh: 120px; --lift: 60px; position: relative; isolation: isolate; min-height: 200px; }
+    .f-back {
+      position: absolute; inset: 0; overflow: hidden; border-radius: 22px; background: var(--back);
+      transition: translate 1s var(--ease), opacity .9s var(--ease);
+    }
+    .f-back::before { content: ""; position: absolute; left: 16px; right: 16px; bottom: -8px; height: 50px; }
+    .folder::before {
+      content: ""; position: absolute; z-index: -1; left: 16px; right: 16px; bottom: -6px; height: 56px; border-radius: 40px;
+      background: var(--shadow); filter: blur(20px); transition: opacity .9s var(--ease);
+    }
+    .f-art { position: absolute; left: 0; top: 0; display: block; max-width: none; opacity: 0; filter: blur(12px) saturate(.6);
+      transition: opacity 1.1s var(--ease), filter 1.1s var(--ease), transform 1.1s var(--ease); }
+    .f-art[data-ready] { opacity: 1; filter: none; }
+    .f-sheen { position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(255,255,255,.22) 0%, rgba(255,255,255,0) 26%),
+                  radial-gradient(120% 80% at 80% 0%, rgba(255,255,255,.14), rgba(255,255,255,0) 60%); }
+
+    .f-files { position: absolute; inset: 0; z-index: 5; pointer-events: none; clip-path: inset(-400px -400px 12px -400px); }
+    .sheet {
+      position: absolute; left: 10%; right: 10%; top: calc(var(--ft) - 6px); height: min(calc(var(--fh) * .9), 200px);
+      border-radius: 14px; overflow: hidden; pointer-events: auto; text-align: left;
+      background: linear-gradient(180deg, var(--paper) 0%, var(--paper-2) 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 0 0 .5px rgba(0,0,0,.12), 0 10px 24px -10px rgba(10,12,20,.35);
+      transform-origin: 50% 100%;
+      transform: translateY(calc(var(--d) * -7px)) rotate(calc(var(--s) * 1.2deg));
+      transition: transform .7s var(--spring) calc(var(--d) * 40ms), opacity .4s var(--ease), translate .9s var(--ease);
+    }
+    .sheet-lines { position: absolute; left: 12px; right: 12px; top: 52px; display: flex; flex-direction: column; gap: 8px; }
+    .sheet-lines i { display: block; height: 5px; border-radius: 3px; background: var(--sheet-line); }
+    .sheet-lines i:nth-child(2) { width: 88%; } .sheet-lines i:nth-child(3) { width: 64%; } .sheet-lines i:nth-child(4) { width: 80%; }
+    .sheet-art { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity .8s var(--ease); }
+    .sheet-art[data-ready] { opacity: 1; }
+    .sheet--listen, .sheet--watch { background: #1a1a1d; }
+    .sheet--listen::after, .sheet--watch::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+      background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.18) 55%, rgba(0,0,0,0) 100%);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.18);
+    }
+    .sheet-head { position: absolute; left: 12px; right: 12px; top: 10px; z-index: 1; display: flex; flex-direction: column; gap: 3px; }
+    .sheet-fmt { font-family: var(--mono); font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+    .sheet-name { font-size: 13px; font-weight: 600; line-height: 1.28; letter-spacing: -0.005em; color: var(--ink);
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .sheet--listen .sheet-fmt, .sheet--watch .sheet-fmt { color: rgba(255,255,255,.72); }
+    .sheet--listen .sheet-name, .sheet--watch .sheet-name { color: #fafafa; }
+    .sheet.is-done { opacity: .55; }
+    .sheet.is-done .sheet-name { text-decoration: line-through; }
+    .sheet.is-nope { display: none; }
+
+    .f-front {
+      position: absolute; left: 0; right: 0; bottom: 0; top: var(--ft); z-index: 10;
+      background: linear-gradient(180deg, var(--glass-a) 0%, var(--glass-b) 38%, var(--glass-c) 100%);
+      -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5);
+      border-radius: 22px; transform-origin: 50% 100%;
+      transition: transform .8s var(--spring), translate 1s var(--ease), opacity 1s var(--ease);
+    }
+    .f-front[data-shaped] { border-radius: 0; }
+    .f-rim { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; fill: none; opacity: var(--rim-o); }
+    .f-hit { position: absolute; inset: 0; z-index: 1; border-radius: 0; }
+    .f-hit:focus-visible { outline-offset: -4px; }
+    .f-label { position: absolute; left: 18px; right: 18px; bottom: 16px; z-index: 2; pointer-events: none; display: flex; flex-direction: column; gap: 4px; }
+    .f-title { font-size: 17px; font-weight: 650; letter-spacing: -0.015em; line-height: 1.2; }
+    .f-teaser { font-size: 14px; line-height: 1.38; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .f-meta { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
+    .f-heads { list-style: none; margin: 4px 0 2px; }
+    .f-heads li { display: flex; flex-direction: column; gap: 3px; padding: 11px 0; border-top: 1px solid var(--hair); }
+    .f-head-title { font-size: 16.5px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; }
+    .f-head-gist { font-size: 14px; line-height: 1.4; color: var(--ink-2); }
+    .f-heads li:first-child { border-top: 0; }
+    .card-lead .f-label { top: 34px; bottom: 18px; justify-content: flex-start; }
+    .card-lead .f-title { font-size: 19px; }
+    .card-lead .f-meta { margin-top: auto; }
+
+    /* hover (or keyboard focus): the glass leans toward you and the files rise and fan */
+    @media (hover: hover) {
+      .folder:hover .f-front, .folder:focus-within .f-front { transform: perspective(900px) rotateX(-8deg); }
+      .folder:hover .sheet, .folder:focus-within .sheet {
+        transform: translate(calc(var(--s) * 9%), calc(-1 * var(--lift) - var(--d) * 16px)) rotate(calc(var(--s) * 3.5deg));
+      }
+      .folder:hover .sheet:hover {
+        transform: translate(calc(var(--s) * 9%), calc(-1 * var(--lift) - var(--d) * 16px - 12px)) rotate(calc(var(--s) * 2deg));
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 0 0 .5px rgba(0,0,0,.12), 0 22px 40px -14px rgba(10,12,20,.45);
+        transition-delay: 0s; z-index: 9 !important;
+      }
+      .folder:hover { z-index: 3; }
+    }
+    /* touch: no hover, so the files peek a little higher */
+    @media (hover: none) {
+      .sheet { transform: translate(calc(var(--s) * 4%), calc(var(--lift) * -0.28 - var(--d) * 9px)) rotate(calc(var(--s) * 2deg)); }
+      .folder:active .f-front { transform: perspective(900px) rotateX(-5deg); }
+    }
+
+    /* entrance: each folder assembles itself the first time it's on screen */
+    .js .folder:not(.in) .f-back { translate: 0 18px; opacity: 0; }
+    .js .folder:not(.in) .sheet { translate: 0 -80px; opacity: 0; }
+    .js .folder:not(.in) .f-front { translate: 0 30px; opacity: 0; }
+    .js .folder:not(.in)::before { opacity: 0; }
+    .folder.in .f-front { transition-delay: 0s, .3s, .3s; }
+
+    /* ---- Rows (inside an opened folder) ---- */
+    .rows { list-style: none; }
+    .row {
+      display: grid; grid-template-columns: 24px minmax(0, 1fr) 28px; column-gap: 12px; align-items: start;
+      padding: 14px 0; border-top: 1px solid var(--hair);
+    }
+    .row:first-child { border-top: 0; }
+    .row-open { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .row-title { font-size: 17px; font-weight: 600; letter-spacing: -0.012em; line-height: 1.3; text-wrap: pretty; }
+    .row-gist { font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+    .row-sum { font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+    .row-src { margin-top: 2px; font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .row-open:hover .row-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--hair-2); }
+    .row-lead .row-title { font-size: 19px; font-weight: 650; }
+    .fmt {
+      display: inline-block; margin-right: 8px; padding: 1px 6px; border-radius: 5px; vertical-align: 1px;
+      font-size: 10px; letter-spacing: .05em; text-transform: uppercase;
+      color: var(--ink-2); background: var(--paper-2); box-shadow: inset 0 0 0 1px var(--hair);
+    }
+    .fmt-listen { color: var(--listen-ink); background: var(--listen-bg); box-shadow: none; }
+    .fmt-watch { color: var(--watch-ink); background: var(--watch-bg); box-shadow: none; }
+    .row-bucket { margin-right: 8px; }
+
+    .act { position: relative; display: grid; place-items: center; color: var(--ink-3); }
+    .act::after { content: ""; position: absolute; inset: -10px; }
+    .act svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+    .act-done { width: 22px; height: 22px; margin-top: 1px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--hair-2); color: transparent;
+      transition: background .2s var(--ease), box-shadow .2s var(--ease); }
+    .act-done svg { width: 14px; height: 14px; stroke-width: 2.4; }
+    .act-done:hover { color: var(--ink-3); box-shadow: inset 0 0 0 1.5px var(--ink-3); }
+    .act-done[aria-pressed="true"] { background: var(--solid); box-shadow: none; color: var(--solid-ink); animation: pop .35s var(--spring); }
+    @keyframes pop { from { transform: scale(.8); } to { transform: scale(1); } }
+    .act-nope { width: 28px; height: 28px; border-radius: 8px; opacity: .7; transition: opacity .2s var(--ease), background .2s var(--ease); }
+    .act-nope svg { width: 15px; height: 15px; stroke-width: 1.8; }
+    .act-nope:hover, .act-nope:focus-visible, .act-nope[aria-pressed="true"] { opacity: 1; background: var(--hair); color: var(--ink); }
+    .row.is-done .row-open { opacity: .5; }
+    .row.is-done .row-title { text-decoration: line-through; text-decoration-thickness: 1px; }
+    .row.is-nope { padding: 9px 0; }
+    .row.is-nope .row-gist, .row.is-nope .row-sum, .row.is-nope .row-src { display: none; }
+    .row.is-nope .row-title { font-size: 14px; font-weight: 500; color: var(--ink-3); }
+    .row.is-nope .act-done { visibility: hidden; }
+
+    /* ---- Footer ---- */
+    .foot { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; }
+    .foot a { font-size: 13px; font-weight: 500; color: var(--ink-2); min-height: 40px; display: inline-flex; align-items: center; }
+    .sync-status { flex: 1 1 260px; font-size: 12.5px; color: var(--ink-3); }
+    .paper { background: var(--paper); border-radius: 18px; padding: 4px 18px; border: 1px solid var(--hair); }
+    .radar { list-style: none; }
+    .radar.archive li { border-top: 1px solid var(--hair); }
+    .radar.archive li:first-child { border-top: 0; }
+    .radar.archive a { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 12px; padding: 13px 0; }
+    .radar-when { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); padding-top: 2px; }
+    .radar-what { font-size: 14.5px; line-height: 1.45; color: var(--ink-2); }
+
+    /* ---- Tablet: 6 columns ---- */
+    @media (min-width: 700px) {
+      .bento { grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: minmax(104px, auto); gap: 16px; }
+      .cell-lede { grid-column: 1 / 5; grid-row: 1 / 3; }
+      .cell-stats { grid-column: 5 / 7; grid-row: 1 / 3; grid-template-columns: 1fr; }
+      .cell-stats .tile + .tile { border-left: 0; border-top: 1px solid var(--hair); }
+      .cell-week { grid-column: 1 / 7; grid-row: 3; }
+      .card-lead { grid-column: 1 / 5; grid-row: 4 / 8; }
+      .card-markets { grid-column: 5 / 7; grid-row: 4 / 6; }
+      .card-ai { grid-column: 5 / 7; grid-row: 6 / 8; }
+      .card-startups { grid-column: 1 / 3; grid-row: 8 / 10; }
+      .card-business { grid-column: 3 / 5; grid-row: 8 / 10; }
+      .card-wildcard { grid-column: 5 / 7; grid-row: 8 / 10; }
+      .week-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; margin: 0; padding: 0; }
+      .week-list li { width: auto; }
+      .lede { font-size: 18px; }
+    }
+    /* ---- Desktop: 12 columns, about one screen ---- */
+    @media (min-width: 1100px) {
+      .bento { grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-rows: minmax(110px, auto); }
+      .cell-lede { grid-column: 1 / 6; grid-row: 1 / 4; display: flex; flex-direction: column; }
+      .cell-lede .commute { margin-top: auto; }
+      .cell-stats { grid-column: 6 / 13; grid-row: 1; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .cell-stats .tile + .tile { border-top: 0; border-left: 1px solid var(--hair); }
+      .cell-week { grid-column: 6 / 10; grid-row: 2 / 4; }
+      .week-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; }
+      .card-wildcard { grid-column: 10 / 13; grid-row: 2 / 4; }
+      .card-lead { grid-column: 1 / 7; grid-row: 4 / 8; }
+      .card-markets { grid-column: 7 / 10; grid-row: 4 / 6; }
+      .card-ai { grid-column: 10 / 13; grid-row: 4 / 6; }
+      .card-startups { grid-column: 7 / 10; grid-row: 6 / 8; }
+      .card-business { grid-column: 10 / 13; grid-row: 6 / 8; }
+    }
+
+    /* ---- Opened folder + item sheets ---- */
+    dialog { color: var(--ink); border: 0; padding: 0; max-width: none; max-height: none; background: var(--paper); }
+    dialog::backdrop { background: var(--scrim); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+    .detail, .fsheet { margin: auto 0 0; width: 100%; max-height: 90vh; overflow-y: auto; overscroll-behavior: contain; border-radius: 22px 22px 0 0; }
+    .detail[open], .fsheet[open] { animation: sheet-up .45s var(--ease); }
+    @keyframes sheet-up { from { transform: translateY(30%); opacity: .5; } to { transform: none; opacity: 1; } }
+    .d-art { position: relative; height: 96px; overflow: hidden; background: radial-gradient(120% 140% at 30% 0%, #3a3a3f 0%, #121214 70%); }
+    .d-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity .6s var(--ease); }
+    .d-art canvas[data-ready] { opacity: 1; }
+    .d-art::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,0) 70%); }
+    .d-head { position: absolute; left: 0; right: 0; top: 0; z-index: 1; display: flex; align-items: center; gap: 8px; padding: 12px 14px; }
+    .d-kicker { flex: 1; font-family: var(--mono); font-size: 11.5px; color: #fafafa; text-shadow: 0 1px 2px rgba(0,0,0,.4); }
+    .key { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; color: #111113;
+      background: rgba(255, 255, 255, 0.86); box-shadow: 0 0 0 1px rgba(0,0,0,.12), 0 4px 10px -6px rgba(0,0,0,.4); }
+    .key svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .fs-body { padding: 18px 22px calc(20px + env(safe-area-inset-bottom)); }
+    .fs-title { font-size: 24px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.2; }
+    .fs-title:focus { outline: none; }
+    .fs-meta { margin: 4px 0 6px; font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
+    .d-body { padding: 20px 22px calc(24px + env(safe-area-inset-bottom)); }
+    .d-src { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
+    .d-title { font-size: 24px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.22; margin: 6px 0 12px; text-wrap: pretty; }
+    .d-title:focus { outline: none; }
+    .d-summary { font-size: 17px; line-height: 1.55; color: var(--ink-2); }
+    .d-block { margin-top: 22px; }
+    .d-label { display: block; font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
+    .d-why { font-size: 16px; line-height: 1.55; padding: 12px 14px; border-radius: 12px; background: var(--paper-2); }
+    .d-list { list-style: none; }
+    .d-list li { font-size: 16px; line-height: 1.5; color: var(--ink-2); padding: 9px 0 9px 16px; position: relative; border-top: 1px solid var(--hair); }
+    .d-list li:first-child { border-top: 0; }
+    .d-list li::before { content: ""; position: absolute; left: 2px; top: 19px; width: 5px; height: 5px; border-radius: 50%; background: var(--ink-3); }
+    .d-list a { display: block; color: var(--ink); font-weight: 500; }
+    .d-list a::after { content: " ↗"; color: var(--ink-3); font-weight: 400; }
+    .d-list a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .d-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+    .btn { min-height: 46px; padding: 0 18px; border-radius: 12px; display: inline-flex; align-items: center; gap: 7px;
+      font-size: 15px; font-weight: 550; background: var(--paper-2); box-shadow: inset 0 0 0 1px var(--hair-2); color: var(--ink);
+      transition: transform .2s var(--ease); }
+    .btn:active { transform: scale(.97); }
+    .btn-primary, .btn[aria-pressed="true"].btn-done { background: var(--solid); box-shadow: none; color: var(--solid-ink); }
+    .btn[aria-pressed="true"].btn-nope { background: var(--hair-2); color: var(--ink-3); }
+    @media (min-width: 900px) {
+      .detail, .fsheet { margin: auto; width: min(640px, 92vw); max-height: 86vh; border-radius: 22px; box-shadow: 0 30px 70px -25px rgba(0,0,0,.5); }
+      .detail[open], .fsheet[open] { animation: sheet-rise .4s var(--ease); }
+      @keyframes sheet-rise { from { transform: translateY(20px) scale(.98); opacity: 0; } to { transform: none; opacity: 1; } }
+      .d-body, .fs-body { padding: 24px 32px 30px; }
+      .d-title { font-size: 27px; }
+    }
+
+    /* ---- Sync settings ---- */
+    .sheet-dlg { margin: auto auto 0; width: 100%; max-width: 620px; max-height: 90vh; overflow-y: auto; border-radius: 22px 22px 0 0;
+      padding: 24px var(--gutter) calc(24px + env(safe-area-inset-bottom)); }
+    @media (min-width: 900px) { .sheet-dlg { margin: auto; border-radius: 22px; padding: 28px 30px; } }
+    .sheet-dlg h2 { font-size: 19px; font-weight: 650; letter-spacing: -0.015em; margin-bottom: 10px; }
+    .sheet-dlg p, .sheet-dlg li { font-size: 15px; color: var(--ink-2); margin-bottom: 10px; }
+    .sheet-dlg ol { padding-left: 20px; margin-bottom: 14px; }
+    .sheet-dlg a { border-bottom: 1px solid var(--hair-2); }
+    .sheet-dlg label { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+    .sheet-dlg input { width: 100%; min-height: 46px; padding: 0 14px; margin: 6px 0 14px; font-size: 16px; font-family: var(--mono);
+      color: var(--ink); background: var(--paper-2); border: 0; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--hair-2); }
+    .sheet-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .sheet-status { margin-top: 12px; font-size: 13px; color: var(--ink-3); min-height: 1.4em; }
+
+    @media (max-width: 420px) { .top-date { display: none; } .tile-value { font-size: 17px; } .tile { padding: 12px; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0s !important; transition-delay: 0s !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body data-date="2026-12-29" data-repo="dean-ai-ux/daily-brief">
+  <header class="top">
+    <div class="top-row">
+      <a class="brand" href="../index.html">Daily Brief</a>
+      <span class="top-date">Tue Dec 29 · 6:21am ET</span>
+      <span class="spacer"></span>
+      <span class="progress" title="Items done or dismissed"><span id="progress-count" aria-live="polite">0 of 0</span><span class="progress-track"><span class="progress-bar" id="progress-bar"></span></span></span>
+      <button type="button" class="ghost" id="open-sync" aria-label="Sync settings" title="Sync settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.5 3.5v3.6h-3.6M5.5 20.5v-3.6h3.6"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 style="position:absolute;left:-9999px">Daily brief for Tuesday, December 29</h1>
+    
+    <div class="bento"><section class="cell cell-lede"><h2 class="cell-label">This morning</h2><p class="lede">North Korean hackers turn mainstream AI chatbots into a $400M crime tool, consumer confidence takes its sharpest hit since 2021 ahead of Wednesday&#x27;s Fed minutes, and SK hynix jumps the gun on next-gen AI memory while YC quietly tilts from software to atoms.</p><p class="feedback-note">No feedback logged yet — nothing to adjust for today.</p><div class="commute"><span class="commute-label">Commute mode</span><div class="fmt-btns"><button type="button" class="fmt-btn fmt-btn--read" data-format="read" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5h6a2 2 0 0 1 2 2V19a2 2 0 0 0-2-2H5zM19 5.5h-6a2 2 0 0 0-2 2V19a2 2 0 0 1 2-2h6z"/></svg><span class="fmt-label">Read</span><span class="fmt-count">8</span></button><button type="button" class="fmt-btn fmt-btn--listen" data-format="listen" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3.5" y="13.5" width="4" height="6" rx="1.5"/><rect x="16.5" y="13.5" width="4" height="6" rx="1.5"/></svg><span class="fmt-label">Listen</span><span class="fmt-count">2</span></button><button type="button" class="fmt-btn fmt-btn--watch" data-format="watch" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="3"/><path d="M10.5 9.5v5l4-2.5z"/></svg><span class="fmt-label">Watch</span><span class="fmt-count">3</span></button></div></div></section><section class="cell cell-stats" aria-label="Markets"><a class="tile" href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854" target="_blank" rel="noopener"><span class="tile-label">S&amp;P 500</span><span class="tile-value">7,378.44</span><span class="tile-note">Mon Dec 23 close · +0.8%</span></a><a class="tile" href="https://www.nationthailand.com/news/world/40075037" target="_blank" rel="noopener"><span class="tile-label">Brent crude</span><span class="tile-value">$90.80</span><span class="tile-note">Dec 24 · steadied as Iran-strike risk eased</span></a><div class="tile"><span class="tile-label">Next up · Wed Dec 30</span><span class="tile-value">FOMC minutes</span><span class="tile-note">Dec 9-10 meeting · 2pm ET</span></div></section><section class="cell cell-week" aria-labelledby="week-h"><h2 class="cell-label" id="week-h">This week</h2><ul class="week-list"><li><span class="week-when">Wed Dec 30</span><span class="week-what">FOMC minutes from the Dec 9-10 meeting, 2pm ET</span></li><li><span class="week-when">Fri Jan 8</span><span class="week-what">December jobs report, 8:30am ET</span></li><li><span class="week-when">Wed Jan 13</span><span class="week-what">December CPI, 8:30am ET</span></li><li><span class="week-when">Jan 25-27</span><span class="week-what">First FOMC meeting of 2027</span></li></ul></section>
+    <section class="cell folder card-wildcard" id="wildcard" data-art="tide" aria-labelledby="wildcard-h">
+      <div class="f-back" aria-hidden="true"><canvas class="f-art"></canvas><div class="f-sheen"></div></div>
+      <div class="f-files" aria-hidden="true"><button type="button" class="sheet sheet--watch" data-id="quanta-physics-2026-breakthroughs" tabindex="-1" style="--d:0;--s:0.00"><canvas class="sheet-art"></canvas><span class="sheet-head"><span class="sheet-fmt">Watch</span><span class="sheet-name">Quanta&#x27;s year in review: 2026&#x27;s biggest breakthroughs in physics</span></span></button></div>
+      <div class="f-front">
+        <svg class="f-rim" aria-hidden="true"></svg>
+        <button type="button" class="f-hit" aria-haspopup="dialog" aria-label="Open Wildcard, 1 item"></button>
+        <div class="f-label">
+          <h2 class="f-title" id="wildcard-h">Wildcard</h2>
+          <p class="f-teaser">Quanta&#x27;s year in review: 2026&#x27;s biggest breakthroughs in physics</p>
+          <span class="f-meta" data-total="1">1 item</span>
+        </div>
+      </div>
+      <div class="f-list" hidden><ul class="rows">
+        <li class="row" data-id="quanta-physics-2026-breakthroughs" data-format="watch">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">Quanta&#x27;s year in review: 2026&#x27;s biggest breakthroughs in physics</span>
+            <span class="row-gist">A tour of 2026&#x27;s physics highlights, including the Legacy Survey of Space and Time&#x27;s first results.</span>
+            <span class="row-src"><span class="fmt fmt-watch">Watch</span>Quanta Magazine · Dec 17 · video, year-in-review</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li></ul></div>
+    </section>
+    <section class="cell folder card-lead" id="lead" data-art="aurora" aria-labelledby="lead-h">
+      <div class="f-back" aria-hidden="true"><canvas class="f-art"></canvas><div class="f-sheen"></div></div>
+      <div class="f-files" aria-hidden="true"><button type="button" class="sheet sheet--read" data-id="consumer-confidence-december-plunge" tabindex="-1" style="--d:1;--s:1.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">US consumer confidence posts its sharpest drop since 2021</span></span></button><button type="button" class="sheet sheet--read" data-id="nk-hackers-ai-chatbots" tabindex="-1" style="--d:0;--s:-1.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">North Korean hackers used US AI chatbots in $400M crypto theft, WSJ finds</span></span></button></div>
+      <div class="f-front">
+        <svg class="f-rim" aria-hidden="true"></svg>
+        <button type="button" class="f-hit" aria-haspopup="dialog" aria-label="Open The lead, 2 items"></button>
+        <div class="f-label">
+          <h2 class="f-title" id="lead-h">The lead</h2>
+          <ul class="f-heads"><li><span class="f-head-title">North Korean hackers used US AI chatbots in $400M crypto theft, WSJ finds</span><span class="f-head-gist">Gemini, ChatGPT, Claude and Grok turn up at nearly every stage of a year-long North Korean theft campaign.</span></li><li><span class="f-head-title">US consumer confidence posts its sharpest drop since 2021</span><span class="f-head-gist">The index fell 10.2 points to 92.2, wiping out most of November&#x27;s post-midterm bounce.</span></li></ul>
+          <span class="f-meta" data-total="2">2 items</span>
+        </div>
+      </div>
+      <div class="f-list" hidden><ul class="rows">
+        <li class="row row-lead" data-id="nk-hackers-ai-chatbots" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">North Korean hackers used US AI chatbots in $400M crypto theft, WSJ finds</span>
+            <span class="row-sum">A Wall Street Journal investigation found North Korean operatives used Gemini, ChatGPT, Claude and Grok at nearly every stage of a crypto-theft scheme the FBI calls FaceStealer, which hit more than 1,400 victims and took over $400 million. The hackers used the chatbots to write malware, lure victims and sort stolen files for valuable targets.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>The Next Web (WSJ investigation) · Dec 25 · WSJ investigation</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li>
+        <li class="row row-lead" data-id="consumer-confidence-december-plunge" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">US consumer confidence posts its sharpest drop since 2021</span>
+            <span class="row-sum">The Conference Board&#x27;s Consumer Confidence Index dropped 10.2 points to 92.2 in December, its biggest one-month fall since August 2021, reversing most of November&#x27;s post-midterm-election jump. Both the present-situation and expectations components fell sharply, with economists citing equity losses, Fed rate signals and persistent inflation worries.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>Conference Board · Dec 22 · data release</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li></ul></div>
+    </section>
+    <section class="cell folder card-markets" id="markets" data-art="verdant" aria-labelledby="markets-h">
+      <div class="f-back" aria-hidden="true"><canvas class="f-art"></canvas><div class="f-sheen"></div></div>
+      <div class="f-files" aria-hidden="true"><button type="button" class="sheet sheet--read" data-id="oil-steadies-iran-deescalation" tabindex="-1" style="--d:1;--s:1.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">Oil steadies near $91 as Iran-strike risk fades, 2027 glut fears linger</span></span></button><button type="button" class="sheet sheet--read" data-id="fed-minutes-due-wednesday" tabindex="-1" style="--d:0;--s:-1.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">Fed releases December meeting minutes Wednesday, capping a volatile year</span></span></button></div>
+      <div class="f-front">
+        <svg class="f-rim" aria-hidden="true"></svg>
+        <button type="button" class="f-hit" aria-haspopup="dialog" aria-label="Open Markets &amp; macro, 2 items"></button>
+        <div class="f-label">
+          <h2 class="f-title" id="markets-h">Markets & macro</h2>
+          <p class="f-teaser">Fed releases December meeting minutes Wednesday, capping a volatile year</p>
+          <span class="f-meta" data-total="2">2 items</span>
+        </div>
+      </div>
+      <div class="f-list" hidden><ul class="rows">
+        <li class="row" data-id="fed-minutes-due-wednesday" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">Fed releases December meeting minutes Wednesday, capping a volatile year</span>
+            <span class="row-gist">Investors want to know how split the committee really was after December&#x27;s hike to 4.00-4.25%.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>Khaleej Times (Reuters) · Preview · minutes due Dec 30, 2pm ET</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li>
+        <li class="row" data-id="oil-steadies-iran-deescalation" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">Oil steadies near $91 as Iran-strike risk fades, 2027 glut fears linger</span>
+            <span class="row-gist">Brent held near $90.80 after Trump played down further Iran strikes, even as 2027 oversupply worries build.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>The Nation Thailand (Reuters) · Dec 24</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li></ul></div>
+    </section>
+    <section class="cell folder card-ai" id="ai" data-art="ember" aria-labelledby="ai-h">
+      <div class="f-back" aria-hidden="true"><canvas class="f-art"></canvas><div class="f-sheen"></div></div>
+      <div class="f-files" aria-hidden="true"><button type="button" class="sheet sheet--watch" data-id="claude-code-12-agents-demo" tabindex="-1" style="--d:2;--s:1.00"><canvas class="sheet-art"></canvas><span class="sheet-head"><span class="sheet-fmt">Watch</span><span class="sheet-name">A builder&#x27;s walkthrough: running 12 AI agents inside Claude Code at once</span></span></button><button type="button" class="sheet sheet--read" data-id="hn-everyone-building-no-one-using" tabindex="-1" style="--d:1;--s:0.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">Hacker News&#x27; top story: &#x27;Everyone is building something and no one is using anything&#x27;</span></span></button><button type="button" class="sheet sheet--read" data-id="sk-hynix-hbm4e-early" tabindex="-1" style="--d:0;--s:-1.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">SK hynix starts HBM4E mass production months ahead of schedule</span></span></button></div>
+      <div class="f-front">
+        <svg class="f-rim" aria-hidden="true"></svg>
+        <button type="button" class="f-hit" aria-haspopup="dialog" aria-label="Open AI &amp; the new thing, 3 items"></button>
+        <div class="f-label">
+          <h2 class="f-title" id="ai-h">AI & the new thing</h2>
+          <p class="f-teaser">SK hynix starts HBM4E mass production months ahead of schedule</p>
+          <span class="f-meta" data-total="3">3 items</span>
+        </div>
+      </div>
+      <div class="f-list" hidden><ul class="rows">
+        <li class="row" data-id="sk-hynix-hbm4e-early" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">SK hynix starts HBM4E mass production months ahead of schedule</span>
+            <span class="row-gist">The AI-memory maker moved up its next-gen chip to meet surging demand for 32GB, eight-layer stacks.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>Korea Times · Dec 27</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li>
+        <li class="row" data-id="hn-everyone-building-no-one-using" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">Hacker News&#x27; top story: &#x27;Everyone is building something and no one is using anything&#x27;</span>
+            <span class="row-gist">A Tell HN post argues AI-assisted shipping has outrun anyone&#x27;s capacity to actually try what gets built.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>Hacker News · Dec 26 · 1,195+ points</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li>
+        <li class="row" data-id="claude-code-12-agents-demo" data-format="watch">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">A builder&#x27;s walkthrough: running 12 AI agents inside Claude Code at once</span>
+            <span class="row-gist">A hands-on look at orchestrating a dozen parallel agents in Claude Code, no manual coding.</span>
+            <span class="row-src"><span class="fmt fmt-watch">Watch</span>YouTube · Dec 24 · demo, no-code framing</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li></ul></div>
+    </section>
+    <section class="cell folder card-startups" id="startups" data-art="glacier" aria-labelledby="startups-h">
+      <div class="f-back" aria-hidden="true"><canvas class="f-art"></canvas><div class="f-sheen"></div></div>
+      <div class="f-files" aria-hidden="true"><button type="button" class="sheet sheet--read" data-id="pally-yc-ai-texting-assistant-raise" tabindex="-1" style="--d:1;--s:1.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">YC-backed Pally raises $5.2M seed for an AI assistant that lives in your texts</span></span></button><button type="button" class="sheet sheet--watch" data-id="yc-demo-day-atoms-trend" tabindex="-1" style="--d:0;--s:-1.00"><canvas class="sheet-art"></canvas><span class="sheet-head"><span class="sheet-fmt">Watch</span><span class="sheet-name">YC&#x27;s Garry Tan: the batch keeps tilting from &#x27;bits&#x27; to &#x27;atoms&#x27;</span></span></button></div>
+      <div class="f-front">
+        <svg class="f-rim" aria-hidden="true"></svg>
+        <button type="button" class="f-hit" aria-haspopup="dialog" aria-label="Open Startups &amp; YC, 2 items"></button>
+        <div class="f-label">
+          <h2 class="f-title" id="startups-h">Startups & YC</h2>
+          <p class="f-teaser">YC&#x27;s Garry Tan: the batch keeps tilting from &#x27;bits&#x27; to &#x27;atoms&#x27;</p>
+          <span class="f-meta" data-total="2">2 items</span>
+        </div>
+      </div>
+      <div class="f-list" hidden><ul class="rows">
+        <li class="row" data-id="yc-demo-day-atoms-trend" data-format="watch">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">YC&#x27;s Garry Tan: the batch keeps tilting from &#x27;bits&#x27; to &#x27;atoms&#x27;</span>
+            <span class="row-gist">Physical-product startups rose from roughly a quarter to about 30% of the batch in three months, Tan says.</span>
+            <span class="row-src"><span class="fmt fmt-watch">Watch</span>TBPN · Dec 2 · TBPN interview</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li>
+        <li class="row" data-id="pally-yc-ai-texting-assistant-raise" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">YC-backed Pally raises $5.2M seed for an AI assistant that lives in your texts</span>
+            <span class="row-gist">The Y Combinator startup pitches an assistant you interact with entirely over text message, not an app.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>Dealroom · $30M valuation</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li></ul></div>
+    </section>
+    <section class="cell folder card-business" id="business" data-art="dusk" aria-labelledby="business-h">
+      <div class="f-back" aria-hidden="true"><canvas class="f-art"></canvas><div class="f-sheen"></div></div>
+      <div class="f-files" aria-hidden="true"><button type="button" class="sheet sheet--listen" data-id="odd-lots-tooze-wages-of-destruction" tabindex="-1" style="--d:2;--s:1.00"><canvas class="sheet-art"></canvas><span class="sheet-head"><span class="sheet-fmt">Listen</span><span class="sheet-name">Odd Lots: Adam Tooze on the 20th anniversary of &#x27;Wages of Destruction&#x27;</span></span></button><button type="button" class="sheet sheet--listen" data-id="acquired-lego-episode" tabindex="-1" style="--d:1;--s:0.00"><canvas class="sheet-art"></canvas><span class="sheet-head"><span class="sheet-fmt">Listen</span><span class="sheet-name">Acquired&#x27;s season finale: how LEGO nearly went bankrupt, then took over toys</span></span></button><button type="button" class="sheet sheet--read" data-id="amazon-drops-altman-film" tabindex="-1" style="--d:0;--s:-1.00"><span class="sheet-lines"><i></i><i></i><i></i><i></i></span><span class="sheet-head"><span class="sheet-fmt">Read</span><span class="sheet-name">Amazon shelves its $45M Sam Altman film after Jassy watched it</span></span></button></div>
+      <div class="f-front">
+        <svg class="f-rim" aria-hidden="true"></svg>
+        <button type="button" class="f-hit" aria-haspopup="dialog" aria-label="Open Business stories, 3 items"></button>
+        <div class="f-label">
+          <h2 class="f-title" id="business-h">Business stories</h2>
+          <p class="f-teaser">Amazon shelves its $45M Sam Altman film after Jassy watched it</p>
+          <span class="f-meta" data-total="3">3 items</span>
+        </div>
+      </div>
+      <div class="f-list" hidden><ul class="rows">
+        <li class="row" data-id="amazon-drops-altman-film" data-format="read">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">Amazon shelves its $45M Sam Altman film after Jassy watched it</span>
+            <span class="row-gist">CEO Andy Jassy watched &#x27;Artificial&#x27; and discussed killing it, months after Amazon put $50B into OpenAI.</span>
+            <span class="row-src"><span class="fmt fmt-read">Read</span>The Next Web (WSJ) · Dec 24-25 · WSJ report</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li>
+        <li class="row" data-id="acquired-lego-episode" data-format="listen">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">Acquired&#x27;s season finale: how LEGO nearly went bankrupt, then took over toys</span>
+            <span class="row-gist">The world&#x27;s biggest toy company nearly collapsed two decades ago before returning to the bricks that built it.</span>
+            <span class="row-src"><span class="fmt fmt-listen">Listen</span>Acquired · Fall 2026 season finale</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li>
+        <li class="row" data-id="odd-lots-tooze-wages-of-destruction" data-format="listen">
+          <button type="button" class="act act-done" aria-pressed="false" aria-label="Mark done" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12.5l3.5 3.5 7.5-8"/></svg></button>
+          <button type="button" class="row-open" aria-haspopup="dialog">
+            <span class="row-title">Odd Lots: Adam Tooze on the 20th anniversary of &#x27;Wages of Destruction&#x27;</span>
+            <span class="row-gist">A look back at Tooze&#x27;s landmark study of the Nazi war economy, two decades after publication.</span>
+            <span class="row-src"><span class="fmt fmt-listen">Listen</span>Bloomberg Odd Lots · Dec 21 · 41 min</span>
+          </button>
+          <button type="button" class="act act-nope" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+        </li></ul></div>
+    </section></div>
+    <footer class="foot">
+      <a href="../archive/index.html">Archive</a>
+      <p class="sync-status" id="sync-status"></p>
+    </footer>
+  </main>
+
+  <dialog id="fsheet" class="fsheet" aria-labelledby="fs-title">
+    <div class="d-art">
+      <canvas id="fs-canvas" aria-hidden="true"></canvas>
+      <div class="d-head">
+        <span class="d-kicker" id="fs-kicker"></span>
+        <button type="button" class="key" id="fs-close" aria-label="Close folder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>
+      </div>
+    </div>
+    <div class="fs-body">
+      <h2 class="fs-title" id="fs-title" tabindex="-1"></h2>
+      <p class="fs-meta" id="fs-meta"></p>
+      <ul class="rows" id="fs-rows"></ul>
+    </div>
+  </dialog>
+
+  <dialog id="detail" class="detail" aria-labelledby="d-title">
+    <div class="d-art">
+      <canvas id="d-canvas" aria-hidden="true"></canvas>
+      <div class="d-head">
+        <span class="d-kicker" id="d-section"></span>
+        <button type="button" class="key" id="d-prev" aria-label="Previous item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" class="key" id="d-next" aria-label="Next item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="key" id="d-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button>
+      </div>
+    </div>
+    <div class="d-body">
+      <p class="d-src" id="d-src"></p>
+      <h2 class="d-title" id="d-title" tabindex="-1"></h2>
+      <p class="d-summary" id="d-summary"></p>
+      <div class="d-block" id="d-why-block"><span class="d-label">Why it matters</span><p class="d-why" id="d-why"></p></div>
+      <div class="d-block" id="d-deeper-block"><span class="d-label">Go deeper</span><ul class="d-list" id="d-deeper"></ul></div>
+      <div class="d-block" id="d-related-block"><span class="d-label">Related</span><ul class="d-list" id="d-related"></ul></div>
+      <div class="d-actions">
+        <a class="btn btn-primary" id="d-open" target="_blank" rel="noopener">Read ↗</a>
+        <button type="button" class="btn btn-done" id="d-done" aria-pressed="false">✓ Done</button>
+        <button type="button" class="btn btn-nope" id="d-nope" aria-pressed="false">✕ Not for me</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="sync-sheet" class="sheet-dlg" aria-labelledby="sync-title">
+    <form method="dialog">
+      <h2 id="sync-title">Teach tomorrow's brief</h2>
+      <p>Your ✓ and ✕ marks are always saved on this device. Add a GitHub token once and they also sync to the repo, where the morning run reads them.</p>
+      <ol>
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">new fine-grained token</a>.</li>
+        <li>Repository access: <b>Only select repositories</b> → <b>daily-brief</b>.</li>
+        <li>Permissions → Repository → <b>Contents: Read and write</b>. Generate and copy.</li>
+      </ol>
+      <label for="token-input">GitHub token</label>
+      <input id="token-input" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">
+      <div class="sheet-actions">
+        <button type="button" class="btn btn-primary" id="token-save">Save &amp; sync</button>
+        <button type="button" class="btn" id="token-clear">Remove token</button>
+        <button type="submit" class="btn">Close</button>
+      </div>
+      <p class="sheet-status" id="sheet-status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <script type="application/json" id="brief-data">{"items": [{"id": "nk-hackers-ai-chatbots", "section": "lead", "sectionTitle": "The lead", "title": "North Korean hackers used US AI chatbots in $400M crypto theft, WSJ finds", "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj", "source": "The Next Web (WSJ investigation)", "format": "read", "meta": "Dec 25 · WSJ investigation", "gist": "Gemini, ChatGPT, Claude and Grok turn up at nearly every stage of a year-long North Korean theft campaign.", "summary": "A Wall Street Journal investigation found North Korean operatives used Gemini, ChatGPT, Claude and Grok at nearly every stage of a crypto-theft scheme the FBI calls FaceStealer, which hit more than 1,400 victims and took over $400 million. The hackers used the chatbots to write malware, lure victims and sort stolen files for valuable targets.", "why": "Dean works with Claude daily — this is the clearest look yet at how attackers are weaponizing the same mainstream AI tools, and where the guardrails held or didn't.", "deeper": ["WSJ reviewed more than 30,000 of the hackers' web visits from Nov 2025 to Nov 2026, including hundreds of chatbot conversation titles.", "Usage split per the WSJ's count: Gemini used on 121 days, ChatGPT 107, Claude 49, Grok 39.", "Secondary reporting says some tools refused to write malware-like code outright in several cases.", "The FBI ties the operation to North Korean groups Sapphire Sleet, BlueNoroff and APT38."], "related": [{"title": "Stockanalysis: North Korean hackers used AI chatbots, breached Binance staff", "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"}]}, {"id": "consumer-confidence-december-plunge", "section": "lead", "sectionTitle": "The lead", "title": "US consumer confidence posts its sharpest drop since 2021", "url": "https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026", "source": "Conference Board", "format": "read", "meta": "Dec 22 · data release", "gist": "The index fell 10.2 points to 92.2, wiping out most of November's post-midterm bounce.", "summary": "The Conference Board's Consumer Confidence Index dropped 10.2 points to 92.2 in December, its biggest one-month fall since August 2021, reversing most of November's post-midterm-election jump. Both the present-situation and expectations components fell sharply, with economists citing equity losses, Fed rate signals and persistent inflation worries.", "why": "This is the freshest read on how households feel heading into the Fed's rate path and the 2027 outlook — a weak number raises the stakes for Wednesday's FOMC minutes.", "deeper": ["Present Situation Index fell 11.4 points to 119.9; Expectations Index fell 9.2 points to 73.8.", "November's reading was revised down to 102.4; confidence fell across all political affiliations in December.", "The labor differential (jobs plentiful vs. hard to get) narrowed to 5.9% from 12.2%.", "Conference Board economist Fergus McCormick cited equity-market losses and inflation concerns as drivers."], "related": [{"title": "Stockanalysis: Conference Board index falls from 102.4 to 92.2 in December", "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"}]}, {"id": "fed-minutes-due-wednesday", "section": "markets", "sectionTitle": "Markets & macro", "title": "Fed releases December meeting minutes Wednesday, capping a volatile year", "url": "https://www.khaleejtimes.com/business/wall-street-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year", "source": "Khaleej Times (Reuters)", "format": "read", "meta": "Preview · minutes due Dec 30, 2pm ET", "gist": "Investors want to know how split the committee really was after December's hike to 4.00-4.25%.", "summary": "Wall Street is waiting on Wednesday's release of minutes from the Fed's Dec 9-10 meeting, where the committee voted to raise rates a second time this year to a 4.00-4.25% range amid visible disagreement among officials over how much more tightening 2027 needs.", "why": "", "deeper": ["Markets price roughly an 85% chance of a third straight hike at the Jan 27, 2027 FOMC meeting; some banks still expect the final hike in March instead.", "A hawkish-sounding account could pressure rate-sensitive stocks and push yields higher; a visibly split committee could calm those fears instead.", "Comes right after December's consumer-confidence plunge, adding to the case for a cautious tone."], "related": []}, {"id": "oil-steadies-iran-deescalation", "section": "markets", "sectionTitle": "Markets & macro", "title": "Oil steadies near $91 as Iran-strike risk fades, 2027 glut fears linger", "url": "https://www.nationthailand.com/news/world/40075037", "source": "The Nation Thailand (Reuters)", "format": "read", "meta": "Dec 24", "gist": "Brent held near $90.80 after Trump played down further Iran strikes, even as 2027 oversupply worries build.", "summary": "Brent crude steadied around $90.80 a barrel on Christmas Eve after President Trump downplayed the chance of further strikes on Iran, easing a geopolitical risk premium. Separately, US crude stocks rose 828,000 barrels in the week to Dec 18, and analysts flagged a potential 2027 supply surplus as a drag on prices into next year.", "why": "", "deeper": ["US crude inventories stood at 423.3 million barrels as of Dec 18, per the EIA.", "Earlier in December, Brent spiked toward $94 on Middle East tanker attacks and Houthi strikes on Saudi facilities before easing back.", "Several analysts expect a 2027 supply glut to weigh on prices even if geopolitical risk stays contained."], "related": [{"title": "Oilprice.com: Brent buckles under the weight of 2027 oversupply fears", "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html"}]}, {"id": "sk-hynix-hbm4e-early", "section": "ai", "sectionTitle": "AI & the new thing", "title": "SK hynix starts HBM4E mass production months ahead of schedule", "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e", "source": "Korea Times", "format": "read", "meta": "Dec 27", "gist": "The AI-memory maker moved up its next-gen chip to meet surging demand for 32GB, eight-layer stacks.", "summary": "SK hynix said Dec 27 it has begun mass production of its 8-layer, 32GB HBM4E memory chips, originally planned for early 2027, after customer demand shifted toward that configuration. The company claims over 16Gbps per pin and 20%+ better power efficiency than HBM4; it has been sampling a 12-layer, 48GB version since June.", "why": "", "deeper": ["Samsung shipped its own HBM4E samples in May and targets mass production between January and June 2027 — SK hynix's early start widens its lead.", "The release names no customers or shipment volumes.", "HBM chips are a bottleneck input for Nvidia and other AI accelerators, so a faster ramp eases one supply constraint on the AI buildout."], "related": []}, {"id": "hn-everyone-building-no-one-using", "section": "ai", "sectionTitle": "AI & the new thing", "title": "Hacker News' top story: 'Everyone is building something and no one is using anything'", "url": "https://news.ycombinator.com/item?id=50911997", "source": "Hacker News", "format": "read", "meta": "Dec 26 · 1,195+ points", "gist": "A Tell HN post argues AI-assisted shipping has outrun anyone's capacity to actually try what gets built.", "summary": "A Dec 26 Tell HN post argued that thousands of non-slop projects ship every day, yet almost nobody installs or uses them, because the people who'd normally be users are now busy building their own things. It topped the Hacker News front page with over 1,195 points and 870+ comments.", "why": "", "deeper": ["The post's framing: people who used to be the audience for new software are now shipping their own, so nobody has time left to use what others make.", "A separate roundup counted 1,116 Show HN posts in one week, with only 13 clearing 100 points — the same distribution problem from a different angle.", "Comments split between blaming AI-driven volume and blaming weak discovery/coordination, rather than any drop in build quality."], "related": []}, {"id": "claude-code-12-agents-demo", "section": "ai", "sectionTitle": "AI & the new thing", "title": "A builder's walkthrough: running 12 AI agents inside Claude Code at once", "url": "https://www.youtube.com/watch?v=Gq5ha5jjJF4", "source": "YouTube", "format": "watch", "meta": "Dec 24 · demo, no-code framing", "gist": "A hands-on look at orchestrating a dozen parallel agents in Claude Code, no manual coding.", "summary": "A YouTube demo published Dec 24 walks through setting up 12 parallel AI agents inside Claude Code without writing code directly, assigning each a distinct role and showing a case where one agent flagged another's error.", "why": "", "deeper": [], "related": []}, {"id": "yc-demo-day-atoms-trend", "section": "startups", "sectionTitle": "Startups & YC", "title": "YC's Garry Tan: the batch keeps tilting from 'bits' to 'atoms'", "url": "https://dealroom.co/news/talk--muz0PtyhaM-yc-tilts-to-atoms-mistral-goes-sovereign-and-rangeview-prints-its-foundr/", "source": "TBPN", "format": "watch", "meta": "Dec 2 · TBPN interview", "gist": "Physical-product startups rose from roughly a quarter to about 30% of the batch in three months, Tan says.", "summary": "On TBPN, YC president Garry Tan said the share of YC's current batch building physical products rose from about a quarter to roughly 30% over three months, and argued that as building software gets cheaper, knowing what to build is becoming the scarcer skill.", "why": "", "deeper": ["Tan's view: software is now easy enough to build that differentiation shifts to picking the right problem, not execution speed.", "The same segment featured Mistral AI's Timothée Lacroix and Rangeview's Cameron Schiller."], "related": []}, {"id": "pally-yc-ai-texting-assistant-raise", "section": "startups", "sectionTitle": "Startups & YC", "title": "YC-backed Pally raises $5.2M seed for an AI assistant that lives in your texts", "url": "https://dealroom.co/news/143591-pally-raises-5-2m-seed-for-an-ai-assistant-that-lives-in-your-texts/", "source": "Dealroom", "format": "read", "meta": "$30M valuation", "gist": "The Y Combinator startup pitches an assistant you interact with entirely over text message, not an app.", "summary": "Pally, a Y Combinator-backed startup, raised a $5.2 million seed round at a $30 million valuation for an AI assistant that works entirely through text messages instead of a standalone app; it launched its current product in June 2026.", "why": "", "deeper": [], "related": []}, {"id": "amazon-drops-altman-film", "section": "business", "sectionTitle": "Business stories", "title": "Amazon shelves its $45M Sam Altman film after Jassy watched it", "url": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched", "source": "The Next Web (WSJ)", "format": "read", "meta": "Dec 24-25 · WSJ report", "gist": "CEO Andy Jassy watched 'Artificial' and discussed killing it, months after Amazon put $50B into OpenAI.", "summary": "The WSJ reported that Amazon CEO Andy Jassy watched Artificial, the company's roughly $45 million film about OpenAI's 2023 leadership crisis starring Andrew Garfield as Sam Altman, and discussed getting rid of it with MGM studio chief Mike Hopkins. Amazon says the finished film simply fell short; the decision comes four months after Amazon invested $50 billion in OpenAI. Distributor Neon picked it up and opened it on Christmas Day.", "why": "", "deeper": ["The WSJ account describes the film, directed by Luca Guadagnino, as portraying Altman as dishonest and manipulative.", "Sources differ on the budget: WSJ says $45M, the NYT says around $40M.", "Filmmakers are reportedly free to seek another distributor for wider release; Neon has already opened it theatrically."], "related": [{"title": "GeekWire: Amazon MGM Studios drops film about Sam Altman months after $50B OpenAI deal", "url": "https://www.geekwire.com/2026/amazon-mgm-studios-drops-film-about-sam-altman-months-after-tech-giants-50b-openai-deal/"}]}, {"id": "acquired-lego-episode", "section": "business", "sectionTitle": "Business stories", "title": "Acquired's season finale: how LEGO nearly went bankrupt, then took over toys", "url": "https://www.acquired.fm/episodes/lego", "source": "Acquired", "format": "listen", "meta": "Fall 2026 season finale", "gist": "The world's biggest toy company nearly collapsed two decades ago before returning to the bricks that built it.", "summary": "Acquired's Fall 2026 season finale covers The LEGO Group's near-bankruptcy in the early 2000s and its turnaround into the world's largest toy company by returning to its core: the brick.", "why": "", "deeper": [], "related": []}, {"id": "odd-lots-tooze-wages-of-destruction", "section": "business", "sectionTitle": "Business stories", "title": "Odd Lots: Adam Tooze on the 20th anniversary of 'Wages of Destruction'", "url": "https://podcastaddict.com/odd-lots/episode/259547340", "source": "Bloomberg Odd Lots", "format": "listen", "meta": "Dec 21 · 41 min", "gist": "A look back at Tooze's landmark study of the Nazi war economy, two decades after publication.", "summary": "Historian Adam Tooze joins Odd Lots to mark the 20th anniversary of his book Wages of Destruction, discussing what his study of the Nazi economy's constraints and contradictions still teaches about war economies today.", "why": "", "deeper": [], "related": []}, {"id": "quanta-physics-2026-breakthroughs", "section": "wildcard", "sectionTitle": "Wildcard", "title": "Quanta's year in review: 2026's biggest breakthroughs in physics", "url": "https://www.quantamagazine.org/videos/2026s-biggest-breakthroughs-in-physics/", "source": "Quanta Magazine", "format": "watch", "meta": "Dec 17 · video, year-in-review", "gist": "A tour of 2026's physics highlights, including the Legacy Survey of Space and Time's first results.", "summary": "Quanta Magazine's year-end video covers 2026's major physics developments, including early results from the Legacy Survey of Space and Time, a 10-year survey of the night sky.", "why": "", "deeper": [], "related": []}]}</script>
+  <script>
+  var Art = (function () {
+    var PRESETS = {
+      aurora:  { style: 'streak', colors: ['#f4efe9', '#e9c2b8', '#c2433f', '#2a1e2a', '#22395e', '#6f97c2', '#e5edf4'], scale: 0.7, warp: 1.4, angle: -0.62, gloss: 0.18, veins: 0 },
+      ember:   { style: 'marble', colors: ['#07090c', '#16252c', '#3d5f68', '#1a1416', '#a3201a', '#ef4a2b', '#ff8a5c'], scale: 0.62, warp: 3.2, angle: -0.5, gloss: 0.55, veins: 0.6 },
+      dusk:    { style: 'marble', colors: ['#120c18', '#3e2850', '#8f6c9c', '#2b1a24', '#b3502f', '#eab08a', '#fbe7d2'], scale: 0.75, warp: 3.6, angle: 0.8, gloss: 0.5, veins: 0.5 },
+      glacier: { style: 'streak', colors: ['#f7f8fa', '#d9e2ea', '#9fb4c7', '#e8edf2', '#bccbd8', '#ffffff'], scale: 0.7, warp: 1.6, angle: 0.35, gloss: 0.25, veins: 0 },
+      tide:    { style: 'streak', colors: ['#0b1b22', '#14424f', '#2f7f86', '#e9e2cf', '#f6efe0', '#c9a46a', '#3b2a1c'], scale: 0.7, warp: 1.8, angle: 0.9, gloss: 0.3, veins: 0 },
+      verdant: { style: 'marble', colors: ['#070b08', '#173024', '#4f7a5a', '#141812', '#a7843a', '#e9cf87', '#fbf3d6'], scale: 0.7, warp: 3.4, angle: 2.1, gloss: 0.5, veins: 0.5 }
+    };
+    function hexToRgb(hex) {
+      var h = hex.replace(/^#/, '');
+      var n = /^[0-9a-f]{6}$/i.test(h) ? parseInt(h, 16) : 0x808080;
+      return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    }
+    function rng(seed) {
+      var a = seed >>> 0;
+      return function () {
+        a = (a + 0x6d2b79f5) >>> 0;
+        var t = a;
+        t = Math.imul(t ^ (t >>> 15), t | 1);
+        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+    function hashString(s) {
+      var h = 2166136261;
+      for (var i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+      return h >>> 0;
+    }
+    function makeFbm(seed) {
+      var r = rng(seed), perm = new Uint8Array(512), grad = new Float32Array(512), p = [], i;
+      for (i = 0; i < 256; i++) p.push(i);
+      for (i = 255; i > 0; i--) { var j = Math.floor(r() * (i + 1)), t = p[i]; p[i] = p[j]; p[j] = t; }
+      for (i = 0; i < 512; i++) perm[i] = p[i & 255];
+      for (i = 0; i < 256; i++) { var an = r() * Math.PI * 2; grad[i * 2] = Math.cos(an); grad[i * 2 + 1] = Math.sin(an); }
+      function noise(x, y) {
+        var xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, X = xi & 255, Y = yi & 255;
+        var h00 = perm[X + perm[Y]] * 2, h10 = perm[X + 1 + perm[Y]] * 2, h01 = perm[X + perm[Y + 1]] * 2, h11 = perm[X + 1 + perm[Y + 1]] * 2;
+        var d00 = grad[h00] * xf + grad[h00 + 1] * yf, d10 = grad[h10] * (xf - 1) + grad[h10 + 1] * yf;
+        var d01 = grad[h01] * xf + grad[h01 + 1] * (yf - 1), d11 = grad[h11] * (xf - 1) + grad[h11 + 1] * (yf - 1);
+        var u = xf * xf * xf * (xf * (xf * 6 - 15) + 10), v = yf * yf * yf * (yf * (yf * 6 - 15) + 10);
+        return d00 + u * (d10 - d00) + v * (d01 - d00 + u * (d11 - d01 - d10 + d00));
+      }
+      return function (x, y, octaves) {
+        var sum = 0, amp = 0.5;
+        for (var o = 0; o < octaves; o++) {
+          sum += amp * noise(x, y);
+          var nx = 1.6 * x + 1.2 * y + 7.1;
+          y = -1.2 * x + 1.6 * y + 3.3; x = nx; amp *= 0.5;
+        }
+        return sum;
+      };
+    }
+    // The field is sampled on a half-resolution grid and brought up with Catmull-Rom.
+    function createJob(width, height, recipe, seed) {
+      var w = Math.max(1, Math.round(width)), h = Math.max(1, Math.round(height));
+      var stops = recipe.colors.map(function (c, i) { return { t: i / (recipe.colors.length - 1), c: hexToRgb(c) }; });
+      var scale = recipe.scale, warp = recipe.warp, gloss = recipe.gloss, veins = recipe.veins, streak = recipe.style === 'streak';
+      var fbm = makeFbm(seed * 977 + 13), r = rng(seed + 1), ox = r() * 50, oy = r() * 50;
+      var angle = recipe.angle + (r() - 0.5) * 0.5, ca = Math.cos(angle), sa = Math.sin(angle), m = Math.min(w, h);
+      var gw = Math.ceil(w / 2) + 3, gh = Math.ceil(h / 2) + 3;
+      var G = new Float32Array(gw * gh), GQ = new Float32Array(gw * gh), F = new Float32Array(w * h), Q = new Float32Array(w * h);
+      var pixels = new Uint8ClampedArray(w * h * 4), row = 0;
+      function field(gy) {
+        for (var gx = 0; gx < gw; gx++) {
+          var u = ((gx - 1) * 2 - w / 2) / m, v = ((gy - 1) * 2 - h / 2) / m;
+          var px = (u * ca - v * sa) * scale, py = (u * sa + v * ca) * scale;
+          if (streak) { px *= 0.14; py *= 2.2; }
+          px += ox; py += oy;
+          var qx = fbm(px, py, 3), qy = fbm(px + 5.2, py + 1.3, 3);
+          var rx = fbm(px + warp * qx + 1.7, py + warp * qy + 9.2, 3), ry = fbm(px + warp * qx + 8.3, py + warp * qy + 2.8, 3);
+          G[gy * gw + gx] = fbm(px + warp * rx, py + warp * ry, 4);
+          GQ[gy * gw + gx] = Math.sqrt(qx * qx + qy * qy);
+        }
+      }
+      function upsample() {
+        var cr = function (a, b, c, d) { return (-a + 9 * b + 9 * c - d) / 16; };
+        var T = new Float32Array(w * gh), x, y, c;
+        for (var gy = 0; gy < gh; gy++) {
+          var rr = gy * gw;
+          for (x = 0; x < w; x++) { c = (x >> 1) + 1; T[gy * w + x] = x & 1 ? cr(G[rr + c - 1], G[rr + c], G[rr + c + 1], G[rr + c + 2]) : G[rr + c]; }
+        }
+        for (y = 0; y < h; y++) {
+          c = (y >> 1) + 1;
+          for (x = 0; x < w; x++) {
+            F[y * w + x] = y & 1 ? cr(T[(c - 1) * w + x], T[c * w + x], T[(c + 1) * w + x], T[(c + 2) * w + x]) : T[c * w + x];
+            var gx = (x >> 1) + 1, q0 = GQ[c * gw + gx];
+            var qxx = x & 1 ? (q0 + GQ[c * gw + gx + 1]) / 2 : q0;
+            var q1 = y & 1 ? (x & 1 ? (GQ[(c + 1) * gw + gx] + GQ[(c + 1) * gw + gx + 1]) / 2 : GQ[(c + 1) * gw + gx]) : qxx;
+            Q[y * w + x] = (qxx + q1) / 2;
+          }
+        }
+      }
+      function colorize() {
+        var sample = [], stride = Math.max(1, Math.floor(F.length / 4096)), i;
+        for (i = 0; i < F.length; i += stride) sample.push(F[i]);
+        sample.sort(function (a, b) { return a - b; });
+        var lo = sample[Math.floor(sample.length * 0.02)], hi = sample[Math.floor(sample.length * 0.98)], k = 1 / (hi - lo || 1);
+        var lx = -0.55, ly = -0.65, lz = 0.52, slope = k * m * 0.012;
+        for (var y = 0; y < h; y++) {
+          for (var x = 0; x < w; x++) {
+            i = y * w + x;
+            var t = (F[i] - lo) * k; t = t < 0 ? 0 : t > 1 ? 1 : t;
+            var j = 1; while (j < stops.length - 1 && stops[j].t < t) j++;
+            var a = stops[j - 1], b = stops[j], f = (t - a.t) / (b.t - a.t || 1);
+            f = f < 0 ? 0 : f > 1 ? 1 : f; f = f * f * (3 - 2 * f);
+            var gx = (F[x < w - 1 ? i + 1 : i] - F[x > 0 ? i - 1 : i]) * slope;
+            var gy = (F[y < h - 1 ? i + w : i] - F[y > 0 ? i - w : i]) * slope;
+            var nd = (-gx * lx - gy * ly + lz) / Math.sqrt(gx * gx + gy * gy + 1);
+            var spec = Math.pow(nd > 0 ? nd : 0, 24) * gloss * 255;
+            var silk = 1 + 0.035 * Math.sin(t * 150 + Q[i] * 24);
+            var vein = veins * Math.max(0, 1 - Math.abs(Q[i] - 0.42) * 14) * 0.6;
+            var lit = (0.82 + 0.28 * nd) * silk * (1 - vein);
+            pixels[i * 4] = (a.c[0] + (b.c[0] - a.c[0]) * f) * lit + spec;
+            pixels[i * 4 + 1] = (a.c[1] + (b.c[1] - a.c[1]) * f) * lit + spec;
+            pixels[i * 4 + 2] = (a.c[2] + (b.c[2] - a.c[2]) * f) * lit + spec;
+            pixels[i * 4 + 3] = 255;
+          }
+        }
+      }
+      return {
+        width: w, height: h, pixels: pixels,
+        step: function (rows) {
+          if (row >= gh) return true;
+          var end = Math.min(gh, row + Math.max(1, rows));
+          while (row < end) field(row++);
+          if (row < gh) return false;
+          upsample(); colorize(); return true;
+        }
+      };
+    }
+    var queue = [], pumping = false;
+    function pump() {
+      if (pumping) return;
+      pumping = true;
+      function tick() {
+        var until = performance.now() + 7;
+        while (queue.length && performance.now() < until) {
+          var head = queue[0];
+          if (head.job.step(4)) {
+            queue.shift();
+            var c = document.createElement('canvas');
+            c.width = head.job.width; c.height = head.job.height;
+            c.getContext('2d').putImageData(new ImageData(head.job.pixels, c.width, c.height), 0, 0);
+            head.done(c);
+          }
+        }
+        if (queue.length) requestAnimationFrame(tick); else pumping = false;
+      }
+      requestAnimationFrame(tick);
+    }
+    function paint(preset, seedText, w, h, done) {
+      var recipe = PRESETS[preset];
+      if (!recipe) return;
+      queue.push({ job: createJob(w, h, recipe, hashString(seedText) % 997), done: done });
+      pump();
+    }
+    return { paint: paint };
+  })();
+
+  (function () {
+    var DATE = document.body.dataset.date;
+    var REPO = document.body.dataset.repo;
+    var KEY = 'brief:' + DATE;
+    var PENDING = 'brief:pending:' + DATE;
+    var TOKEN = 'brief:token';
+    var API = 'https://api.github.com/repos/' + REPO;
+    var FILE = API + '/contents/feedback/' + DATE + '.json';
+    var DATA = JSON.parse(document.getElementById('brief-data').textContent).items;
+    var BY_ID = {};
+    DATA.forEach(function (it) { BY_ID[it.id] = it; });
+    var ORDER = DATA.map(function (it) { return it.id; });
+    var REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function $(id) { return document.getElementById(id); }
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+    // Storage can throw (private mode, blocked site data); the page must still work.
+    var store = {
+      get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+      set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+      del: function (k) { try { localStorage.removeItem(k); } catch (e) {} }
+    };
+
+    var hadLocal = store.get(KEY) !== null;
+    var state = {};
+    try { state = JSON.parse(store.get(KEY) || '{}') || {}; } catch (e) { state = {}; }
+
+    var rows = Array.prototype.slice.call(document.querySelectorAll('.row'));
+    var sheets = Array.prototype.slice.call(document.querySelectorAll('.sheet'));
+    var folders = Array.prototype.slice.call(document.querySelectorAll('.folder'));
+    var current = null;       // item open in the detail sheet
+    var navList = ORDER;      // what prev/next walks through
+    function setStatus(t) { $('sync-status').textContent = t; }
+
+    /* ---- Folder shapes: a real folder's silhouette, sized to each bento cell ---- */
+    var R = 20;
+    function backPath(w, h, x1, t) {
+      return 'M0 ' + (t + R) + 'A' + R + ' ' + R + ' 0 0 1 ' + R + ' ' + t + 'L' + x1 + ' ' + t +
+        'C' + (x1 + 24) + ' ' + t + ' ' + (x1 + 26) + ' 0 ' + (x1 + 52) + ' 0L' + (w - R) + ' 0A' + R + ' ' + R + ' 0 0 1 ' + w + ' ' + R +
+        'L' + w + ' ' + (h - R) + 'A' + R + ' ' + R + ' 0 0 1 ' + (w - R) + ' ' + h + 'L' + R + ' ' + h + 'A' + R + ' ' + R + ' 0 0 1 0 ' + (h - R) + 'Z';
+    }
+    function frontPath(w, h, tw, d) {
+      return 'M0 ' + R + 'A' + R + ' ' + R + ' 0 0 1 ' + R + ' 0L' + tw + ' 0C' + (tw + 26) + ' 0 ' + (tw + 28) + ' ' + d + ' ' + (tw + 54) + ' ' + d +
+        'L' + (w - R) + ' ' + d + 'A' + R + ' ' + R + ' 0 0 1 ' + w + ' ' + (d + R) + 'L' + w + ' ' + (h - R) +
+        'A' + R + ' ' + R + ' 0 0 1 ' + (w - R) + ' ' + h + 'L' + R + ' ' + h + 'A' + R + ' ' + R + ' 0 0 1 0 ' + (h - R) + 'Z';
+    }
+    function shape(folder) {
+      var w = folder.offsetWidth, h = folder.offsetHeight;
+      if (!w || !h) return;
+      var lead = folder.id === 'lead';
+      var bt = 18;                                            // top of the back panel's tab
+      var ft = Math.round(h * (lead ? 0.24 : 0.42));          // top of the front glass
+      ft = Math.max(ft, bt + 56);
+      var fh = h - ft;
+      folder.style.setProperty('--ft', ft + 'px');
+      folder.style.setProperty('--fh', fh + 'px');
+      folder.style.setProperty('--lift', Math.round(Math.min(ft - bt - 4, fh * 0.55)) + 'px');
+      var back = folder.querySelector('.f-back');
+      back.style.top = bt + 'px';
+      back.style.clipPath = "path('" + backPath(w, h - bt, Math.round(w * 0.46), 16) + "')";
+      back.style.borderRadius = '0';
+      var front = folder.querySelector('.f-front'), rim = folder.querySelector('.f-rim');
+      var tw = Math.max(110, Math.min(w * 0.42, w - 54 - R - 10));
+      var fp = frontPath(w, fh, Math.round(tw), 22);
+      front.style.clipPath = "path('" + fp + "')";
+      front.dataset.shaped = '';
+      rim.setAttribute('width', w); rim.setAttribute('height', fh); rim.setAttribute('viewBox', '0 0 ' + w + ' ' + fh);
+      var gid = 'rim-' + folder.id;
+      rim.innerHTML = '<defs><linearGradient id="' + gid + '" x1="0" y1="0" x2="0" y2="1">' +
+        '<stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".3" stop-color="#fff" stop-opacity=".35"/>' +
+        '<stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient></defs>' +
+        '<path d="' + fp + '" stroke="url(#' + gid + ')" stroke-width="2.4"/>';
+      paintFolder(folder, w, h - bt);
+    }
+
+    // back-panel art, once per size; podcast and video files get their own small prints
+    var DENS = Math.min(1.5, window.devicePixelRatio || 1);
+    function paintFolder(folder, w, h) {
+      var art = folder.querySelector('.f-art');
+      if (Math.abs((folder._artW || 0) - w) > w * 0.15 || Math.abs((folder._artH || 0) - h) > h * 0.15) {
+        folder._artW = w; folder._artH = h;
+        Art.paint(folder.dataset.art, DATE + folder.dataset.art, w * DENS, h * DENS, function (src) {
+          art.width = src.width; art.height = src.height;
+          art.getContext('2d').drawImage(src, 0, 0);
+          art.style.width = w + 'px'; art.style.height = h + 'px';
+          art.dataset.ready = '';
+          folder._src = src;
+          if (current && BY_ID[current].section === folder.id) paintArt($('d-canvas'), folder.id);
+          if (openFolderKey === folder.id) paintArt($('fs-canvas'), folder.id);
+        });
+      }
+      folder.querySelectorAll('.sheet-art').forEach(function (c) {
+        var sw = c.offsetWidth, sh = c.offsetHeight;
+        if (!sw || c._w === sw) return;
+        c._w = sw;
+        Art.paint(folder.dataset.art, c.parentNode.dataset.id, sw * DENS, sh * DENS, function (src) {
+          c.width = src.width; c.height = src.height;
+          c.getContext('2d').drawImage(src, 0, 0);
+          c.dataset.ready = '';
+        });
+      });
+    }
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(function (entries) { entries.forEach(function (e) { shape(e.target); }); });
+      folders.forEach(function (f) { ro.observe(f); });
+    } else {
+      folders.forEach(shape);
+      window.addEventListener('resize', function () { folders.forEach(shape); });
+    }
+
+    // each folder assembles itself the first time it's on screen
+    if (!REDUCED && window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          io.unobserve(e.target);
+          setTimeout(function () { e.target.classList.add('in'); }, folders.indexOf(e.target) % 4 * 80);
+        });
+      }, { threshold: 0.05 });
+      folders.forEach(function (f) { io.observe(f); });
+    } else {
+      folders.forEach(function (f) { f.classList.add('in'); });
+    }
+
+    /* ---- Art for the sheets' headers, cropped from a folder's print ---- */
+    function paintArt(canvas, section) {
+      var folder = document.getElementById(section);
+      var src = folder && folder._src;
+      var box = canvas.parentNode, dw = box.clientWidth, dh = box.clientHeight;
+      delete canvas.dataset.ready;
+      if (!src || !dw) return;
+      var dens = Math.min(2, window.devicePixelRatio || 1);
+      canvas.width = Math.round(dw * dens); canvas.height = Math.round(dh * dens);
+      var aspect = dw / dh, sw = src.width, sh = sw / aspect;
+      if (sh > src.height) { sh = src.height; sw = sh * aspect; }
+      canvas.getContext('2d').drawImage(src, (src.width - sw) / 2, 0, sw, sh, 0, 0, canvas.width, canvas.height);
+      canvas.dataset.ready = '';
+    }
+
+    /* ---- Opening a folder: its rows move into a paper sheet, and back on close ---- */
+    var fsheet = $('fsheet'), fsRows = $('fs-rows');
+    var borrowed = [];
+    var openFolderKey = null;
+    // Put borrowed rows back where they came from. Runs synchronously (the dialog's close
+    // event is async), in reverse so each row's original next sibling is already home.
+    function restoreRows() {
+      for (var i = borrowed.length - 1; i >= 0; i--) borrowed[i].parent.insertBefore(borrowed[i].row, borrowed[i].next);
+      borrowed = [];
+    }
+    function openList(title, kicker, artKey, list) {
+      restoreRows();
+      borrowed = list.map(function (row) { return { row: row, parent: row.parentNode, next: row.nextSibling }; });
+      list.forEach(function (row) { fsRows.appendChild(row); });
+      navList = list.map(function (row) { return row.dataset.id; });
+      openFolderKey = artKey;
+      $('fs-title').textContent = title;
+      $('fs-kicker').textContent = kicker;
+      updateFolderMeta();
+      if (!fsheet.open) { if (fsheet.showModal) fsheet.showModal(); else fsheet.setAttribute('open', ''); }
+      paintArt($('fs-canvas'), artKey);
+      fsheet.scrollTop = 0;
+      $('fs-title').focus({ preventScroll: true });
+    }
+    function updateFolderMeta() {
+      if (!fsheet.open && !borrowed.length) return;
+      var n = borrowed.length, done = borrowed.filter(function (b) { return state[b.row.dataset.id]; }).length;
+      $('fs-meta').textContent = n + (n === 1 ? ' item' : ' items') + (done ? ' · ' + done + ' done' : '') + ' · tap one to go deeper';
+    }
+    function closeList() { restoreRows(); openFolderKey = null; navList = ORDER; if (fsheet.open) fsheet.close(); }
+    fsheet.addEventListener('close', function () { restoreRows(); openFolderKey = null; if (!current) navList = ORDER; });
+    $('fs-close').addEventListener('click', closeList);
+    fsheet.addEventListener('click', function (e) { if (e.target === fsheet) closeList(); });
+
+    folders.forEach(function (f) {
+      var title = f.querySelector('.f-title').textContent;
+      f.querySelector('.f-hit').addEventListener('click', function () {
+        openList(title, 'Folder', f.id, Array.prototype.slice.call(f.querySelectorAll('.f-list .row')));
+      });
+    });
+    // a file that's risen out of a folder opens straight to its item
+    sheets.forEach(function (s) {
+      s.addEventListener('click', function () {
+        var folder = s.closest('.folder');
+        navList = Array.prototype.map.call(folder.querySelectorAll('.f-list .row'), function (r) { return r.dataset.id; });
+        openDetail(s.dataset.id);
+      });
+    });
+    // Commute mode: every read, listen or watch across all folders
+    var FORMAT_TITLE = { read: 'Everything to read', listen: 'Everything to listen to', watch: 'Everything to watch' };
+    document.querySelectorAll('.fmt-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.dataset.format;
+        var list = rows.filter(function (r) { return r.dataset.format === f; });
+        var first = list[0] && BY_ID[list[0].dataset.id];
+        openList(FORMAT_TITLE[f], 'Commute mode', first ? first.section : 'lead', list);
+      });
+    });
+
+    /* ---- Marks ---- */
+    function paintMarks() {
+      var marked = 0;
+      rows.forEach(function (el) {
+        var s = state[el.dataset.id];
+        el.classList.toggle('is-done', s === 'done');
+        el.classList.toggle('is-nope', s === 'nope');
+        el.querySelector('.act-done').setAttribute('aria-pressed', String(s === 'done'));
+        el.querySelector('.act-nope').setAttribute('aria-pressed', String(s === 'nope'));
+        if (s) marked++;
+      });
+      sheets.forEach(function (el) {
+        var s = state[el.dataset.id];
+        el.classList.toggle('is-done', s === 'done');
+        el.classList.toggle('is-nope', s === 'nope');
+      });
+      folders.forEach(function (f) {
+        var meta = f.querySelector('.f-meta'), total = +meta.dataset.total;
+        var ids = Array.prototype.map.call(f.querySelectorAll('.sheet'), function (s) { return s.dataset.id; });
+        var all = DATA.filter(function (it) { return it.section === f.id; });
+        var n = all.filter(function (it) { return state[it.id]; }).length;
+        meta.textContent = total + (total === 1 ? ' item' : ' items') + (n ? ' · ' + n + ' done' : '');
+      });
+      $('progress-count').textContent = marked + ' of ' + rows.length;
+      $('progress-bar').style.width = rows.length ? (100 * marked / rows.length) + '%' : '0';
+      updateFolderMeta();
+      if (current) paintDetailState();
+    }
+    function toggle(id, v) {
+      if (state[id] === v) delete state[id]; else state[id] = v;
+      store.set(KEY, JSON.stringify(state));
+      store.set(PENDING, '1');
+      paintMarks();
+      queueSync();
+    }
+    rows.forEach(function (el) {
+      var id = el.dataset.id;
+      el.querySelector('.act-done').addEventListener('click', function () { toggle(id, 'done'); });
+      el.querySelector('.act-nope').addEventListener('click', function () { toggle(id, 'nope'); });
+      el.querySelector('.row-open').addEventListener('click', function () { openDetail(id); });
+    });
+
+    /* ---- Item sheet ---- */
+    var detail = $('detail');
+    var OPEN_LABEL = { read: 'Read ↗', listen: 'Listen ↗', watch: 'Watch ↗' };
+    function fillList(listId, blockId, entries, render) {
+      var ul = $(listId);
+      ul.textContent = '';
+      entries.forEach(function (e) { var li = document.createElement('li'); render(li, e); ul.appendChild(li); });
+      $(blockId).hidden = entries.length === 0;
+    }
+    function paintDetailState() {
+      var s = state[current];
+      $('d-done').setAttribute('aria-pressed', String(s === 'done'));
+      $('d-nope').setAttribute('aria-pressed', String(s === 'nope'));
+    }
+    function openDetail(id) {
+      var it = BY_ID[id];
+      if (!it) return;
+      current = id;
+      if (navList.indexOf(id) < 0) navList = ORDER;
+      $('d-section').textContent = it.sectionTitle + ' · ' + pad(navList.indexOf(id) + 1) + '/' + pad(navList.length);
+      $('d-src').textContent = [OPEN_LABEL[it.format].replace(' ↗', ''), it.source, it.meta].filter(Boolean).join(' · ');
+      $('d-title').textContent = it.title;
+      $('d-summary').textContent = it.summary;
+      $('d-why').textContent = it.why;
+      $('d-why-block').hidden = !it.why;
+      fillList('d-deeper', 'd-deeper-block', it.deeper || [], function (li, t) { li.textContent = t; });
+      fillList('d-related', 'd-related-block', it.related || [], function (li, r) {
+        var a = document.createElement('a');
+        a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.title;
+        li.appendChild(a);
+      });
+      var open = $('d-open');
+      open.href = it.url;
+      open.textContent = OPEN_LABEL[it.format] || 'Open ↗';
+      paintDetailState();
+      if (!detail.open) { if (detail.showModal) detail.showModal(); else detail.setAttribute('open', ''); }
+      paintArt($('d-canvas'), it.section);
+      detail.scrollTop = 0;
+      $('d-title').focus({ preventScroll: true });
+    }
+    function step(delta) {
+      var i = navList.indexOf(current) + delta;
+      if (i >= 0 && i < navList.length) openDetail(navList[i]);
+    }
+    function closeDetail() { if (detail.close) detail.close(); else detail.removeAttribute('open'); }
+    detail.addEventListener('close', function () { current = null; if (!fsheet.open) navList = ORDER; });
+    $('d-close').addEventListener('click', closeDetail);
+    $('d-prev').addEventListener('click', function () { step(-1); });
+    $('d-next').addEventListener('click', function () { step(1); });
+    $('d-done').addEventListener('click', function () { toggle(current, 'done'); });
+    $('d-nope').addEventListener('click', function () { toggle(current, 'nope'); });
+    detail.addEventListener('click', function (e) { if (e.target === detail) closeDetail(); });
+    document.addEventListener('keydown', function (e) {
+      if (!current) return;
+      if (e.key === 'ArrowRight') step(1);
+      if (e.key === 'ArrowLeft') step(-1);
+    });
+
+    /* ---- GitHub sync ---- */
+    function b64enc(s) { return btoa(unescape(encodeURIComponent(s))); }
+    function b64dec(s) { return decodeURIComponent(escape(atob(s.replace(/\s/g, '')))); }
+    function headers(token) {
+      var h = { 'Accept': 'application/vnd.github+json' };
+      if (token) h['Authorization'] = 'Bearer ' + token;
+      return h;
+    }
+    function getRemote(token) {
+      return fetch(FILE + '?ref=main&t=' + Date.now(), { headers: headers(token), cache: 'no-store' })
+        .then(function (r) {
+          if (r.status === 404) return { sha: null, data: null };
+          if (!r.ok) throw new Error('GitHub ' + r.status);
+          return r.json().then(function (j) { return { sha: j.sha, data: JSON.parse(b64dec(j.content)) }; });
+        });
+    }
+    function payload() {
+      var out = { date: DATE, updated: new Date().toISOString(), items: [] };
+      ORDER.forEach(function (id) {
+        var s = state[id], it = BY_ID[id];
+        if (!s) return;
+        out.items.push({ id: id, state: s, section: it.section, title: it.title, source: it.source, url: it.url });
+      });
+      return out;
+    }
+
+    var timer = null, syncing = false;
+    var NO_TOKEN = 'Saved on this device. Add a token in sync settings (↻) so tomorrow\'s brief learns from your marks.';
+    function queueSync() { clearTimeout(timer); timer = setTimeout(function () { sync(0); }, 1500); }
+
+    function sync(attempt) {
+      var token = store.get(TOKEN);
+      if (!token) { setStatus(NO_TOKEN); return Promise.resolve(false); }
+      if (syncing) { queueSync(); return Promise.resolve(false); }
+      syncing = true;
+      setStatus('Syncing…');
+      return getRemote(token).then(function (remote) {
+        var body = { message: 'feedback ' + DATE, content: b64enc(JSON.stringify(payload(), null, 2) + '\n'), branch: 'main' };
+        if (remote.sha) body.sha = remote.sha;
+        return fetch(FILE, { method: 'PUT', headers: Object.assign(headers(token), { 'Content-Type': 'application/json' }), body: JSON.stringify(body) });
+      }).then(function (r) {
+        syncing = false;
+        if ((r.status === 409 || r.status === 422) && attempt < 2) return sync(attempt + 1);
+        if (r.status === 401 || r.status === 403) throw new Error('token rejected; it needs Contents: Read and write on daily-brief');
+        if (!r.ok) throw new Error('GitHub ' + r.status);
+        store.del(PENDING);
+        setStatus('Synced at ' + new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + '.');
+        return true;
+      }).catch(function (e) {
+        syncing = false;
+        setStatus('Saved on this device, not synced yet (' + e.message + '). Will retry next time you open this page.');
+        return false;
+      });
+    }
+
+    // On a device with no marks for this day yet, pull any marks made elsewhere.
+    function restore() {
+      if (hadLocal) return Promise.resolve();
+      return getRemote(store.get(TOKEN)).then(function (remote) {
+        if (!remote.data || !remote.data.items || Object.keys(state).length) return;
+        remote.data.items.forEach(function (it) { if (BY_ID[it.id]) state[it.id] = it.state; });
+        store.set(KEY, JSON.stringify(state));
+        paintMarks();
+      }).catch(function () {});
+    }
+
+    paintMarks();
+    restore().then(function () {
+      if (store.get(PENDING)) sync(0);
+      else setStatus(store.get(TOKEN) ? 'Synced with GitHub.' : NO_TOKEN);
+    });
+
+    /* ---- Sync settings ---- */
+    var sheet = $('sync-sheet');
+    var input = $('token-input');
+    var sheetStatus = $('sheet-status');
+    $('open-sync').addEventListener('click', function () {
+      input.value = store.get(TOKEN) || '';
+      sheetStatus.textContent = store.get(TOKEN) ? 'A token is saved on this device.' : '';
+      if (sheet.showModal) sheet.showModal(); else sheet.setAttribute('open', '');
+    });
+    $('token-save').addEventListener('click', function () {
+      var t = input.value.trim();
+      if (!t) { sheetStatus.textContent = 'Paste a token first.'; return; }
+      sheetStatus.textContent = 'Checking token…';
+      fetch(API, { headers: headers(t), cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw new Error('GitHub said ' + r.status + '. Check that the token has access to daily-brief.');
+        store.set(TOKEN, t);
+        store.set(PENDING, '1');
+        sheetStatus.textContent = 'Token saved. Syncing…';
+        return sync(0).then(function (ok) { sheetStatus.textContent = ok ? 'Done. Your marks now sync automatically.' : $('sync-status').textContent; });
+      }).catch(function (e) { sheetStatus.textContent = e.message; });
+    });
+    $('token-clear').addEventListener('click', function () {
+      store.del(TOKEN);
+      input.value = '';
+      sheetStatus.textContent = 'Token removed from this device.';
+      setStatus('Saved on this device only.');
+    });
+  })();
+  </script>
+</body>
+</html>

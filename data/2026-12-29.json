@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T06:21:41-05:00",
+  "lede": "North Korean hackers turn mainstream AI chatbots into a $400M crime tool, consumer confidence takes its sharpest hit since 2021 ahead of Wednesday's Fed minutes, and SK hynix jumps the gun on next-gen AI memory while YC quietly tilts from software to atoms.",
+  "feedback_note": "No feedback logged yet — nothing to adjust for today.",
+  "snapshot": [
+    {"label": "S&P 500", "value": "7,378.44", "note": "Mon Dec 23 close · +0.8%", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"},
+    {"label": "Brent crude", "value": "$90.80", "note": "Dec 24 · steadied as Iran-strike risk eased", "url": "https://www.nationthailand.com/news/world/40075037"},
+    {"label": "Next up · Wed Dec 30", "value": "FOMC minutes", "note": "Dec 9-10 meeting · 2pm ET"}
+  ],
+  "sections": [
+    {"key": "lead", "items": [
+      {
+        "id": "nk-hackers-ai-chatbots",
+        "title": "North Korean hackers used US AI chatbots in $400M crypto theft, WSJ finds",
+        "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+        "format": "read",
+        "source": "The Next Web (WSJ investigation)",
+        "meta": "Dec 25 · WSJ investigation",
+        "gist": "Gemini, ChatGPT, Claude and Grok turn up at nearly every stage of a year-long North Korean theft campaign.",
+        "summary": "A Wall Street Journal investigation found North Korean operatives used Gemini, ChatGPT, Claude and Grok at nearly every stage of a crypto-theft scheme the FBI calls FaceStealer, which hit more than 1,400 victims and took over $400 million. The hackers used the chatbots to write malware, lure victims and sort stolen files for valuable targets.",
+        "why": "Dean works with Claude daily — this is the clearest look yet at how attackers are weaponizing the same mainstream AI tools, and where the guardrails held or didn't.",
+        "deeper": [
+          "WSJ reviewed more than 30,000 of the hackers' web visits from Nov 2025 to Nov 2026, including hundreds of chatbot conversation titles.",
+          "Usage split per the WSJ's count: Gemini used on 121 days, ChatGPT 107, Claude 49, Grok 39.",
+          "Secondary reporting says some tools refused to write malware-like code outright in several cases.",
+          "The FBI ties the operation to North Korean groups Sapphire Sleet, BlueNoroff and APT38."
+        ],
+        "related": [{"title": "Stockanalysis: North Korean hackers used AI chatbots, breached Binance staff", "url": "https://stockanalysis.com/news/north-korean-hackers-used-ai-chatbots-binance/"}]
+      },
+      {
+        "id": "consumer-confidence-december-plunge",
+        "title": "US consumer confidence posts its sharpest drop since 2021",
+        "url": "https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026",
+        "format": "read",
+        "source": "Conference Board",
+        "meta": "Dec 22 · data release",
+        "gist": "The index fell 10.2 points to 92.2, wiping out most of November's post-midterm bounce.",
+        "summary": "The Conference Board's Consumer Confidence Index dropped 10.2 points to 92.2 in December, its biggest one-month fall since August 2021, reversing most of November's post-midterm-election jump. Both the present-situation and expectations components fell sharply, with economists citing equity losses, Fed rate signals and persistent inflation worries.",
+        "why": "This is the freshest read on how households feel heading into the Fed's rate path and the 2027 outlook — a weak number raises the stakes for Wednesday's FOMC minutes.",
+        "deeper": [
+          "Present Situation Index fell 11.4 points to 119.9; Expectations Index fell 9.2 points to 73.8.",
+          "November's reading was revised down to 102.4; confidence fell across all political affiliations in December.",
+          "The labor differential (jobs plentiful vs. hard to get) narrowed to 5.9% from 12.2%.",
+          "Conference Board economist Fergus McCormick cited equity-market losses and inflation concerns as drivers."
+        ],
+        "related": [{"title": "Stockanalysis: Conference Board index falls from 102.4 to 92.2 in December", "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"}]
+      }
+    ]},
+    {"key": "markets", "items": [
+      {
+        "id": "fed-minutes-due-wednesday",
+        "title": "Fed releases December meeting minutes Wednesday, capping a volatile year",
+        "url": "https://www.khaleejtimes.com/business/wall-street-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
+        "format": "read",
+        "source": "Khaleej Times (Reuters)",
+        "meta": "Preview · minutes due Dec 30, 2pm ET",
+        "gist": "Investors want to know how split the committee really was after December's hike to 4.00-4.25%.",
+        "summary": "Wall Street is waiting on Wednesday's release of minutes from the Fed's Dec 9-10 meeting, where the committee voted to raise rates a second time this year to a 4.00-4.25% range amid visible disagreement among officials over how much more tightening 2027 needs.",
+        "deeper": [
+          "Markets price roughly an 85% chance of a third straight hike at the Jan 27, 2027 FOMC meeting; some banks still expect the final hike in March instead.",
+          "A hawkish-sounding account could pressure rate-sensitive stocks and push yields higher; a visibly split committee could calm those fears instead.",
+          "Comes right after December's consumer-confidence plunge, adding to the case for a cautious tone."
+        ]
+      },
+      {
+        "id": "oil-steadies-iran-deescalation",
+        "title": "Oil steadies near $91 as Iran-strike risk fades, 2027 glut fears linger",
+        "url": "https://www.nationthailand.com/news/world/40075037",
+        "format": "read",
+        "source": "The Nation Thailand (Reuters)",
+        "meta": "Dec 24",
+        "gist": "Brent held near $90.80 after Trump played down further Iran strikes, even as 2027 oversupply worries build.",
+        "summary": "Brent crude steadied around $90.80 a barrel on Christmas Eve after President Trump downplayed the chance of further strikes on Iran, easing a geopolitical risk premium. Separately, US crude stocks rose 828,000 barrels in the week to Dec 18, and analysts flagged a potential 2027 supply surplus as a drag on prices into next year.",
+        "deeper": [
+          "US crude inventories stood at 423.3 million barrels as of Dec 18, per the EIA.",
+          "Earlier in December, Brent spiked toward $94 on Middle East tanker attacks and Houthi strikes on Saudi facilities before easing back.",
+          "Several analysts expect a 2027 supply glut to weigh on prices even if geopolitical risk stays contained."
+        ],
+        "related": [{"title": "Oilprice.com: Brent buckles under the weight of 2027 oversupply fears", "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html"}]
+      }
+    ]},
+    {"key": "ai", "items": [
+      {
+        "id": "sk-hynix-hbm4e-early",
+        "title": "SK hynix starts HBM4E mass production months ahead of schedule",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+        "format": "read",
+        "source": "Korea Times",
+        "meta": "Dec 27",
+        "gist": "The AI-memory maker moved up its next-gen chip to meet surging demand for 32GB, eight-layer stacks.",
+        "summary": "SK hynix said Dec 27 it has begun mass production of its 8-layer, 32GB HBM4E memory chips, originally planned for early 2027, after customer demand shifted toward that configuration. The company claims over 16Gbps per pin and 20%+ better power efficiency than HBM4; it has been sampling a 12-layer, 48GB version since June.",
+        "deeper": [
+          "Samsung shipped its own HBM4E samples in May and targets mass production between January and June 2027 — SK hynix's early start widens its lead.",
+          "The release names no customers or shipment volumes.",
+          "HBM chips are a bottleneck input for Nvidia and other AI accelerators, so a faster ramp eases one supply constraint on the AI buildout."
+        ]
+      },
+      {
+        "id": "hn-everyone-building-no-one-using",
+        "title": "Hacker News' top story: 'Everyone is building something and no one is using anything'",
+        "url": "https://news.ycombinator.com/item?id=50911997",
+        "format": "read",
+        "source": "Hacker News",
+        "meta": "Dec 26 · 1,195+ points",
+        "gist": "A Tell HN post argues AI-assisted shipping has outrun anyone's capacity to actually try what gets built.",
+        "summary": "A Dec 26 Tell HN post argued that thousands of non-slop projects ship every day, yet almost nobody installs or uses them, because the people who'd normally be users are now busy building their own things. It topped the Hacker News front page with over 1,195 points and 870+ comments.",
+        "deeper": [
+          "The post's framing: people who used to be the audience for new software are now shipping their own, so nobody has time left to use what others make.",
+          "A separate roundup counted 1,116 Show HN posts in one week, with only 13 clearing 100 points — the same distribution problem from a different angle.",
+          "Comments split between blaming AI-driven volume and blaming weak discovery/coordination, rather than any drop in build quality."
+        ]
+      },
+      {
+        "id": "claude-code-12-agents-demo",
+        "title": "A builder's walkthrough: running 12 AI agents inside Claude Code at once",
+        "url": "https://www.youtube.com/watch?v=Gq5ha5jjJF4",
+        "format": "watch",
+        "source": "YouTube",
+        "meta": "Dec 24 · demo, no-code framing",
+        "gist": "A hands-on look at orchestrating a dozen parallel agents in Claude Code, no manual coding.",
+        "summary": "A YouTube demo published Dec 24 walks through setting up 12 parallel AI agents inside Claude Code without writing code directly, assigning each a distinct role and showing a case where one agent flagged another's error."
+      }
+    ]},
+    {"key": "startups", "items": [
+      {
+        "id": "yc-demo-day-atoms-trend",
+        "title": "YC's Garry Tan: the batch keeps tilting from 'bits' to 'atoms'",
+        "url": "https://dealroom.co/news/talk--muz0PtyhaM-yc-tilts-to-atoms-mistral-goes-sovereign-and-rangeview-prints-its-foundr/",
+        "format": "watch",
+        "source": "TBPN",
+        "meta": "Dec 2 · TBPN interview",
+        "gist": "Physical-product startups rose from roughly a quarter to about 30% of the batch in three months, Tan says.",
+        "summary": "On TBPN, YC president Garry Tan said the share of YC's current batch building physical products rose from about a quarter to roughly 30% over three months, and argued that as building software gets cheaper, knowing what to build is becoming the scarcer skill.",
+        "deeper": [
+          "Tan's view: software is now easy enough to build that differentiation shifts to picking the right problem, not execution speed.",
+          "The same segment featured Mistral AI's Timothée Lacroix and Rangeview's Cameron Schiller."
+        ]
+      },
+      {
+        "id": "pally-yc-ai-texting-assistant-raise",
+        "title": "YC-backed Pally raises $5.2M seed for an AI assistant that lives in your texts",
+        "url": "https://dealroom.co/news/143591-pally-raises-5-2m-seed-for-an-ai-assistant-that-lives-in-your-texts/",
+        "format": "read",
+        "source": "Dealroom",
+        "meta": "$30M valuation",
+        "gist": "The Y Combinator startup pitches an assistant you interact with entirely over text message, not an app.",
+        "summary": "Pally, a Y Combinator-backed startup, raised a $5.2 million seed round at a $30 million valuation for an AI assistant that works entirely through text messages instead of a standalone app; it launched its current product in June 2026."
+      }
+    ]},
+    {"key": "business", "items": [
+      {
+        "id": "amazon-drops-altman-film",
+        "title": "Amazon shelves its $45M Sam Altman film after Jassy watched it",
+        "url": "https://thenextweb.com/news/amazon-artificial-openai-film-jassy-watched",
+        "format": "read",
+        "source": "The Next Web (WSJ)",
+        "meta": "Dec 24-25 · WSJ report",
+        "gist": "CEO Andy Jassy watched 'Artificial' and discussed killing it, months after Amazon put $50B into OpenAI.",
+        "summary": "The WSJ reported that Amazon CEO Andy Jassy watched Artificial, the company's roughly $45 million film about OpenAI's 2023 leadership crisis starring Andrew Garfield as Sam Altman, and discussed getting rid of it with MGM studio chief Mike Hopkins. Amazon says the finished film simply fell short; the decision comes four months after Amazon invested $50 billion in OpenAI. Distributor Neon picked it up and opened it on Christmas Day.",
+        "deeper": [
+          "The WSJ account describes the film, directed by Luca Guadagnino, as portraying Altman as dishonest and manipulative.",
+          "Sources differ on the budget: WSJ says $45M, the NYT says around $40M.",
+          "Filmmakers are reportedly free to seek another distributor for wider release; Neon has already opened it theatrically."
+        ],
+        "related": [{"title": "GeekWire: Amazon MGM Studios drops film about Sam Altman months after $50B OpenAI deal", "url": "https://www.geekwire.com/2026/amazon-mgm-studios-drops-film-about-sam-altman-months-after-tech-giants-50b-openai-deal/"}]
+      },
+      {
+        "id": "acquired-lego-episode",
+        "title": "Acquired's season finale: how LEGO nearly went bankrupt, then took over toys",
+        "url": "https://www.acquired.fm/episodes/lego",
+        "format": "listen",
+        "source": "Acquired",
+        "meta": "Fall 2026 season finale",
+        "gist": "The world's biggest toy company nearly collapsed two decades ago before returning to the bricks that built it.",
+        "summary": "Acquired's Fall 2026 season finale covers The LEGO Group's near-bankruptcy in the early 2000s and its turnaround into the world's largest toy company by returning to its core: the brick."
+      },
+      {
+        "id": "odd-lots-tooze-wages-of-destruction",
+        "title": "Odd Lots: Adam Tooze on the 20th anniversary of 'Wages of Destruction'",
+        "url": "https://podcastaddict.com/odd-lots/episode/259547340",
+        "format": "listen",
+        "source": "Bloomberg Odd Lots",
+        "meta": "Dec 21 · 41 min",
+        "gist": "A look back at Tooze's landmark study of the Nazi war economy, two decades after publication.",
+        "summary": "Historian Adam Tooze joins Odd Lots to mark the 20th anniversary of his book Wages of Destruction, discussing what his study of the Nazi economy's constraints and contradictions still teaches about war economies today."
+      }
+    ]},
+    {"key": "wildcard", "items": [
+      {
+        "id": "quanta-physics-2026-breakthroughs",
+        "title": "Quanta's year in review: 2026's biggest breakthroughs in physics",
+        "url": "https://www.quantamagazine.org/videos/2026s-biggest-breakthroughs-in-physics/",
+        "format": "watch",
+        "source": "Quanta Magazine",
+        "meta": "Dec 17 · video, year-in-review",
+        "gist": "A tour of 2026's physics highlights, including the Legacy Survey of Space and Time's first results.",
+        "summary": "Quanta Magazine's year-end video covers 2026's major physics developments, including early results from the Legacy Survey of Space and Time, a 10-year survey of the night sky."
+      }
+    ]}
+  ],
+  "radar": [
+    {"when": "Wed Dec 30", "what": "FOMC minutes from the Dec 9-10 meeting, 2pm ET"},
+    {"when": "Fri Jan 8", "what": "December jobs report, 8:30am ET"},
+    {"when": "Wed Jan 13", "what": "December CPI, 8:30am ET"},
+    {"when": "Jan 25-27", "what": "First FOMC meeting of 2027"}
+  ]
+}
