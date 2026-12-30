@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-30",
+  "generated": "2026-12-30T06:25:00-05:00",
+  "lede": "Trump's strikes on Cuba are rattling geopolitics more than markets; the Fed's December minutes drop today under Warsh; and Nike's hiring freeze is the clearest read yet on how far China demand has fallen.",
+  "snapshot": [
+    {"label": "S&P 500", "value": "7,393.40", "note": "Tue close · -0.3%, 2nd down day", "url": "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php"},
+    {"label": "10-yr Treasury", "value": "5.02%", "note": "Dec 22 · first close above 5% since Dec 8", "url": "https://kalkine.com.au/news/economic-news/why-has-the-10-year-us-yield-held-at-502-after-an-encouraging-20-year-auction"},
+    {"label": "Next up · today", "value": "Fed minutes", "note": "December meeting minutes, under new Chair Warsh", "url": "https://www.wral.com/news/ap/7e08a-federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/"}
+  ],
+  "sections": [
+    {"key": "lead", "items": [
+      {
+        "id": "us-strikes-cuba-havana",
+        "title": "US strikes Cuba in the biggest escalation since the Bay of Pigs",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+        "format": "read",
+        "source": "Al Jazeera",
+        "meta": "Trump: strikes targeted Cuba's drone, missile program",
+        "gist": "F-35s hit a Havana naval shipyard; Cuba cut diplomatic ties but has so far held off retaliating.",
+        "summary": "Trump said the US struck a military facility and naval shipyard in Havana on Dec. 28 to destroy Cuba's drone and missile program; Defense Secretary Hegseth confirmed F-35s carried out the strike. Cuba severed diplomatic relations and ordered US diplomats out, while stopping short of military retaliation.",
+        "why": "The most direct US-Cuba confrontation since the Bay of Pigs, 90 miles from Florida — worth tracking for escalation risk even though markets have so far shrugged it off.",
+        "deeper": [
+          "Trump warned any Cuban retaliation would trigger a 'crippling, devastating and overwhelming' response, and said 'we're not finished.'",
+          "Cuba's government called the US justification 'utterly slanderous and false'; one person was injured and a resulting fire was put out, per Cuban officials.",
+          "The Kremlin denounced the strikes; Mexico's president had warned against intervention the day before.",
+          "Oil barely moved — Cuba isn't a major crude supplier and has imported none since March — though analysts flagged the Strait of Hormuz as the bigger swing factor."
+        ],
+        "related": [
+          {"title": "Chicago Sun-Times/AP: US launches airstrikes on Cuba, a major escalation", "url": "https://chicago.suntimes.com/nation-world/2026/12/28/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months"},
+          {"title": "KPBS/NPR: Trump says 'we're not finished' after US strikes Cuba", "url": "https://www.kpbs.org/news/international/2026/12/28/trump-says-were-not-finished-after-u-s-strikes-cuba"}
+        ]
+      },
+      {
+        "id": "fed-december-minutes-today",
+        "title": "Fed releases December meeting minutes today",
+        "url": "https://www.wral.com/news/ap/7e08a-federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/",
+        "format": "read",
+        "source": "AP",
+        "meta": "Minutes from the Dec 9-10 meeting",
+        "gist": "The holiday week's main event: minutes from the Fed's hike, first real look inside Warsh's committee.",
+        "summary": "AP reports Fed minutes from the December policy meeting, where the Fed raised its benchmark rate, are due out this holiday-shortened week and should offer insight into the inflation fight.",
+        "why": "First substantive look at how Chair Warsh's FOMC is actually arguing out rate policy, right as markets digest a rare December hike.",
+        "deeper": [
+          "Minutes are typically released about three weeks after a meeting; the Dec 9-10 decision puts the release this week.",
+          "Bloomberg reported that six months into his term, Fed watchers are 'clamoring for more Warsh' — he's said relatively little publicly since his August Jackson Hole speech.",
+          "The Boston Globe framed the week as dominated by the inflation fight as the Fed closes out a volatile year."
+        ],
+        "related": [
+          {"title": "Boston Globe: Inflation fight headlines a Fed holiday-shortened week", "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"},
+          {"title": "Bloomberg Tax: Warsh keeps Fed watchers guessing as colleagues fill void", "url": "https://news.bloombergtax.com/banking-law/warsh-keeps-fed-watchers-guessing-as-his-colleagues-fill-void"}
+        ]
+      },
+      {
+        "id": "nike-hiring-freeze-weak-sales",
+        "title": "Nike freezes hiring, cuts travel as China sales keep sliding",
+        "url": "https://fashionunited.com/news/business/nike-plans-hiring-freeze-travel-cuts-amid-weak-sales/2026122176400",
+        "format": "read",
+        "source": "FashionUnited",
+        "meta": "10th straight quarter of declining China sales",
+        "gist": "Nike is pausing most hiring through May and cutting travel after Greater China sales fell nearly a third.",
+        "summary": "Nike confirmed it's limiting hiring and cutting corporate travel for the second half of fiscal 2027 after fiscal Q2 revenue fell 11% to $11B, with Greater China down 32% on a currency-neutral basis — its 10th straight quarter of declining sales there.",
+        "why": "A real-time look at how a marquee consumer brand manages a prolonged China slump — cost discipline over growth, even as its own CFO expects rivals to pick up an estimated $5B of the business it's losing.",
+        "deeper": [
+          "CFO Dave Denton told staff revenue could fall $4B over the next 12 months; Nike kept fiscal 2027 guidance projecting a high-single-digit revenue decline.",
+          "Shares fell 6.6% to $31.75 on the news, Nike's lowest level since 2013.",
+          "Other reporting describes it as limiting hiring rather than a full freeze; exceptions remain for business-critical roles."
+        ],
+        "related": [
+          {"title": "IBTimes: Nike restricts hiring, cuts travel as China sales plunge", "url": "https://www.ibtimes.com/nike-restricts-hiring-cuts-corporate-travel-sales-decline-3811090"}
+        ]
+      }
+    ]},
+    {"key": "markets", "items": [
+      {
+        "id": "stocks-slip-second-day-tech-drag",
+        "title": "Stocks slip for a second day as big tech drags, S&P ends at 7,393",
+        "url": "https://www.thetelegraph.com/business/article/how-major-us-stock-indexes-fared-tuesday-22601829.php",
+        "format": "read",
+        "source": "AP",
+        "meta": "S&P -0.3% · Dow -0.1% · Nasdaq -0.6%",
+        "gist": "A quiet tech-led selloff dragged the S&P to 7,393.40, its second straight down day.",
+        "summary": "US stocks closed lower Tuesday for a second straight session, led down by big tech; the S&P 500 fell 0.3% to 7,393.40, the Dow dipped 0.1% to 50,455.94, and the Nasdaq dropped 0.6% to 24,936.33.",
+        "deeper": [
+          "For the week, the S&P is down 0.5%, the Dow 0.2%, the Nasdaq 1%.",
+          "Both the S&P and Nasdaq saw their 50-day averages slip below their 200-day averages at Tuesday's close, a medium-term trend-reversal signal.",
+          "Year to date: S&P +8%, Dow +5%, Nasdaq +7.3%."
+        ]
+      },
+      {
+        "id": "oil-shrugs-cuba-strike-risk",
+        "title": "Oil shrugs off the Cuba strikes",
+        "url": "https://al-monitor.com/originals/2026/12/oil-shrugs-cuba-strikes-despite-risk-hormuz-replay",
+        "format": "read",
+        "source": "Al-Monitor",
+        "meta": "WTI roughly $79-81/barrel",
+        "gist": "Crude spiked briefly on the Havana strike headlines, then gave it back — Cuba just isn't an oil story.",
+        "summary": "Oil jumped on initial headlines of the US strike on Havana, then retraced, as analysts noted Cuba is not a major crude producer and hasn't imported oil since March. Traders stayed more focused on Middle East tensions.",
+        "deeper": [
+          "WTI was trading near $79-81 a barrel around the strikes.",
+          "Saxo Bank's Ole Hansen argued further Cuba escalation could even be bearish for oil if it pulls US military attention from the Middle East."
+        ],
+        "related": [
+          {"title": "Business Recorder: Oil futures stabilise after spike from US strike on Cuba", "url": "https://www.brecorder.com/news/40455589"}
+        ]
+      },
+      {
+        "id": "treasury-yield-near-5-percent-year-end",
+        "title": "10-year Treasury yield holds near 5% into year-end",
+        "url": "https://kalkine.com.au/news/economic-news/why-has-the-10-year-us-yield-held-at-502-after-an-encouraging-20-year-auction",
+        "format": "read",
+        "source": "Kalkine",
+        "meta": "5.01-5.02% · first close above 5% since Dec 8",
+        "gist": "The benchmark yield is sitting at its highest since early December, up 84bp from where 2026 started.",
+        "summary": "The 10-year Treasury yield settled around 5.01%-5.02% on Dec 22, its first close above 5% since Dec 8, following a well-received 20-year bond auction.",
+        "deeper": ["Up 84 basis points from year-end 2025."]
+      }
+    ]},
+    {"key": "ai", "items": [
+      {
+        "id": "karpathy-tristantube-one-shot",
+        "title": "Karpathy 'one-shots' a 47,000-video YouTube app with Claude Code in 3 minutes",
+        "url": "https://asksurf.ai/pulse/en/karpathy-one-shotted-47000-video-youtube-curation-app-with-claude-code-in-three-minutes",
+        "format": "read",
+        "source": "AskSurf",
+        "meta": "Follow-up to his HackerTube build",
+        "gist": "He turned a friend's YouTube tier-list into a browsable 47,000-video app, by his own account, in one prompt.",
+        "summary": "Karpathy turned Tristan Hume's YouTube channel tier list into a browsable app of roughly 47,000 videos with a TV mode, which he says he 'one-shotted with Claude Code in 3 minutes.' It follows his earlier HackerTube, a 6,454-video site built from Hacker News comment recommendations.",
+        "deeper": [
+          "His own three-minute estimate; a fast first draft doesn't speak to correctness, security, or the cost of maintaining it.",
+          "HackerTube, the earlier project, took about two hours with Claude Opus 5.5 — his own manual steps were just an API key, a server and a domain."
+        ]
+      },
+      {
+        "id": "wes-roth-gemini-titanium-video",
+        "title": "Google ships Gemini Titanium, a cybersecurity-only frontier model",
+        "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
+        "format": "watch",
+        "source": "YouTube · Wes Roth",
+        "meta": "YouTube · uploaded Dec 17",
+        "gist": "A dedicated cyber-defense model that Google says found 100+ zero-days with five outside testers in 48 hours.",
+        "summary": "Google DeepMind announced Gemini Titanium on Dec 16, a frontier model dedicated to cyber defense — vulnerability discovery, exploit development, pen testing and malware reverse engineering. Access is gated to vetted partners; this video walks through the announcement and Google's benchmark claims.",
+        "deeper": [
+          "Google reports 92.2% on SEC-bench Pro (vulnerability discovery) and 99.2% on SRE-bench (reverse engineering) — company-reported, not independently verified.",
+          "Access runs through a gated 'Fairwind Beacon' tier for critical-infrastructure operators and vetted researchers, not a public API."
+        ],
+        "related": [
+          {"title": "Google: Advancing frontier cyber defense with Gemini Titanium", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"}
+        ]
+      },
+      {
+        "id": "claude-opus-5-6-seven-minute-review",
+        "title": "A hands-on look at Claude Opus 5.6, a week after launch",
+        "url": "https://www.youtube.com/watch?v=uvhlH0SY9K0",
+        "format": "watch",
+        "source": "YouTube",
+        "meta": "YouTube · \"Claude Opus 5.6 in 7 Minutes\"",
+        "gist": "A walkthrough of what actually changed in Anthropic's new flagship, beyond the benchmark chart.",
+        "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Dec 21 at the same pricing as Opus 5.5, with reported gains including AutomationBench moving from 27% to 63%. This video reviews the release and what it means in practice for coding workflows.",
+        "deeper": ["Anthropic also made Sonnet 5.6 the default model on its free plan this month."],
+        "related": [
+          {"title": "Anthropic: Claude Opus 5.6", "url": "https://www.anthropic.com/news/claude-opus-5-6"}
+        ]
+      }
+    ]},
+    {"key": "startups", "items": [
+      {
+        "id": "yc-fastest-growing-batch-ai-garry-tan",
+        "title": "YC's Garry Tan: recent batches are the fastest-growing in the fund's history",
+        "url": "https://www.nbcnewyork.com/news/business/money-report/y-combinator-startups-are-fastest-growing-most-profitable-in-fund-history-because-of-ai/6188199/",
+        "format": "read",
+        "source": "CNBC",
+        "meta": "~25% of a recent batch: 95% AI-written code",
+        "gist": "Tan credits AI coding tools for the growth, but outside analysis questions whether it shows up in valuations yet.",
+        "summary": "YC CEO Garry Tan told CNBC that recent YC batches are growing faster than any in the fund's history, with real revenue; he said the Winter 2025 batch grew 10% a week in aggregate, and that about a quarter of current startups have codebases that are roughly 95% AI-written.",
+        "deeper": [
+          "A LessWrong analysis pushes back, saying its preliminary read finds no clear sign yet that generative AI is accelerating YC company growth in valuation terms.",
+          "By some measures the fastest-growing YC batch ever was the small, 16-company Winter 2009 cohort — which included Airbnb."
+        ]
+      }
+    ]},
+    {"key": "business", "items": [
+      {
+        "id": "hibt-darn-tough-sock-mill",
+        "title": "How I Built This: the failing sock mill that became a $150M brand",
+        "url": "https://www.goloudnow.com/podcasts/how-i-built-this-with-guy-raz-113/darn-tough-ric-cabot-the-wild-promise-that-turned-a-failing-sock-mill-into-a-150myear-business-622179",
+        "format": "listen",
+        "source": "How I Built This with Guy Raz",
+        "meta": "~80 min · guest: Ric Cabot",
+        "gist": "Darn Tough's founder mortgaged his house to retool a dying Vermont hosiery mill into a premium wool-sock brand.",
+        "summary": "Ric Cabot describes taking over his father's struggling Vermont sock mill — the bank losing patience, payroll sometimes prioritized over vendors — and betting the company on premium merino wool socks under a new brand, Darn Tough, which now does roughly $150M a year."
+      },
+      {
+        "id": "planet-money-electricity-bill-law",
+        "title": "Will a new law actually lower your electricity bill?",
+        "url": "https://www.gpb.org/news/planet-money/2026/12/11/will-law-lower-your-electricity-bill",
+        "format": "listen",
+        "source": "NPR Planet Money",
+        "meta": "~15 min",
+        "gist": "A look at whether a law aimed at electricity costs will actually move the number on your bill.",
+        "summary": "Planet Money digs into a new law meant to bring down electricity bills and examines what's actually driving the underlying costs it's trying to fix."
+      }
+    ]},
+    {"key": "wildcard", "items": [
+      {
+        "id": "ai-partially-solves-yang-mills-problem",
+        "title": "AI models make a dent in the Yang-Mills Millennium Prize problem",
+        "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+        "format": "read",
+        "source": "Quanta Magazine",
+        "meta": "9 min read",
+        "gist": "OpenAI and Anthropic models helped build a rigorous short-distance piece of the proof; the mass gap is still untouched.",
+        "summary": "Quanta reports that two research groups used internal models from OpenAI and Anthropic to build the first rigorous constructions of the Yang-Mills quantum field theory at short distances — a partial result on one of math's seven Millennium Prize problems. Long-distance uniqueness and the mass gap remain unsolved.",
+        "deeper": ["Part of a broader wave: Quanta has separately reported AI models resolving open questions across analysis, topology, algebraic geometry and number theory since early December."]
+      }
+    ]}
+  ],
+  "radar": [
+    {"when": "Fri Jan 8", "what": "December jobs report, 8:30am ET"},
+    {"when": "Wed Jan 27", "what": "Next FOMC rate decision"}
+  ]
+}
