@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T06:24:51-05:00",
+  "lede": "Fed minutes show a unanimous hike with inflation risk still rising, even as the S&P nears a historic positive year. AI labs shipped at a record clip in December, and YC says agents now write most of its startups' code.",
+  "snapshot": [
+    {"label": "S&P 500", "value": "7,393", "note": "Dec 29 close · -0.35%", "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"},
+    {"label": "10-yr Treasury", "value": "5.05%", "note": "Dec 29 · first year-end above 5% since 2001", "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/"},
+    {"label": "Next up · Jan 4", "value": "ISM Manufacturing", "note": "First big data of 2027"}
+  ],
+  "sections": [
+    {"key": "lead", "items": [
+      {
+        "id": "fed-minutes-unanimous-hike",
+        "title": "Fed minutes: officials unanimous on December hike, flag more inflation risk",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+        "format": "read",
+        "source": "Federal Reserve",
+        "meta": "Dec 8-9 meeting minutes, released Dec 30",
+        "gist": "Rates are rising, not falling, and almost every official still sees inflation risk tilted up.",
+        "summary": "Minutes released Wednesday show the FOMC voted unanimously on Dec 9 to raise its target range to 4.00%-4.25%, its second hike of the year. Almost all participants saw inflation risks tilted to the upside, citing elevated core services inflation from energy, tariffs and data-center investment demand.",
+        "why": "The Fed just spent 2026 hiking into an inflation flare-up instead of cutting, a regime shift already pushing the 10-year Treasury yield above 5% for the first time since 2001.",
+        "deeper": [
+          "Dot plot points to a median year-end 2027 fed funds rate of 4.6% - more hikes are likely.",
+          "Growth risks flagged: cybersecurity breaches, weaker AI investment, energy/geopolitical shocks, fading consumer momentum.",
+          "Chicago Fed's Goolsbee warned Dec 11 that inflation has 'stalled out' and is 'worsening in disturbing ways' - consumer-electronics prices swung from -4% to +15% inflation, a rare public rift with Chair Warsh.",
+          "10-year Treasury yield is on track to close the year above 5% for the first time since 2001."
+        ],
+        "related": [
+          {"title": "Bloomberg: Fed officials unanimous on December hike, signal more increases likely", "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"},
+          {"title": "Seeking Alpha: 'Almost all' officials see inflation risks tilted up", "url": "https://seekingalpha.com/news/4687699-fomc-minutes-show-almost-all-but-not-all-officials-see-inflation-risks-tilted-to-upside"}
+        ]
+      },
+      {
+        "id": "ai-labs-record-release-pace",
+        "title": "AI's big three shipped ~40 major models in 2026 - about one every nine days",
+        "url": "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days/",
+        "format": "read",
+        "source": "FourWeekMBA",
+        "meta": "year-end tracker",
+        "gist": "The model-release treadmill hit a new gear in December: 7 launches in 11 days after a lull.",
+        "summary": "OpenAI, Anthropic and Google together announced roughly 40 major models in 2026, and December alone brought OpenAI's GPT-6.3 Astra, Anthropic's Opus 5.6 and Sonnet 5.6, and Google's Gemini Helium within weeks of each other. Anthropic has reportedly pushed pretraining of its next frontier model to January 2027.",
+        "why": "The sheer cadence of releases is now the central competitive fact in AI, worth knowing where each lab stands heading into the new year.",
+        "deeper": [
+          "OpenAI: 15 major model announcements in 2026; Anthropic: 14; Google: 11, per one tally through Dec 23.",
+          "Five labs shipped 7 models in 11 days in December, after a 22-day gap with no major releases.",
+          "Anthropic's Opus 5.6 and Sonnet 5.6 launched Dec 21."
+        ],
+        "related": [
+          {"title": "Turing Post: Models of December 2026", "url": "https://www.turingpost.com/p/models-of-december-2026"}
+        ]
+      },
+      {
+        "id": "sp500-positive-year-despite-losses",
+        "title": "S&P 500 nears a feat not seen since 1928: a gain despite 8 losing months",
+        "url": "https://www.benzinga.com/markets/market-summary/26/12/64523529/sp-500-could-make-wall-street-history-on-2026s-final-trading-day-despite-8-losing-months-top-analyst-flags-potential-first-since-1928",
+        "format": "read",
+        "source": "Benzinga",
+        "meta": "final trading day of 2026",
+        "gist": "A choppy, Nvidia/Tesla/bitcoin-rattled year could still end green - not seen since 1928.",
+        "summary": "Carson Group's Ryan Detrick notes the S&P 500 could finish 2026 with an annual gain despite eight losing months, which would be the first time that's happened since 1928. The index closed Dec 29 at 7,393.40, roughly 8% higher for the year.",
+        "why": "It's a tidy symbol of how turbulent-but-resilient markets have been all year, and sets the backdrop for whatever 2027 brings.",
+        "deeper": [
+          "Prior record for losing months in a positive year was 7, set in 1976, 1984 and 2005.",
+          "Index fell as much as -11.8% from its peak intra-year, bottoming Dec 15.",
+          "28 record closes were set in 2026, the last on Oct 6."
+        ],
+        "related": []
+      }
+    ]},
+    {"key": "markets", "items": [
+      {
+        "id": "treasury-yield-above-5-year-end",
+        "title": "10-year Treasury yield on track for first year-end close above 5% since 2001",
+        "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/",
+        "format": "read",
+        "source": "StockAnalysis",
+        "meta": "Dec 29 intraday",
+        "gist": "Bond yields spent 2026 climbing back to levels not seen at a year-end in a generation.",
+        "summary": "The 10-year Treasury yield rose to about 5.05% in late December, putting it on course to end the year above 5% for the first time since 2001. It peaked at 5.31% in October.",
+        "deeper": [
+          "Yield ended 2025 at 4.18%.",
+          "Official Dec 28 par yields: 10-year 5.04%, 2-year 4.85%, 30-year 5.44%."
+        ],
+        "related": []
+      },
+      {
+        "id": "wsj-value-investor-fed-hike",
+        "title": "WSJ: a value investor's case for skipping Google, Amazon and Nvidia",
+        "url": "https://podcastaddict.com/wsj-s-take-on-the-week/episode/257632386",
+        "format": "listen",
+        "source": "WSJ's Take on the Week",
+        "meta": "38 min · Dec 13",
+        "gist": "Why one manager is hunting for value abroad instead of the usual mega-cap trio.",
+        "summary": "WSJ's Take on the Week features a value investor explaining why they're looking outside Google, Amazon and Nvidia for 2027, while hosts Gottfried and Demos also unpack the Fed's quarter-point hike and the flattening Treasury yield curve.",
+        "related": []
+      }
+    ]},
+    {"key": "ai", "items": [
+      {
+        "id": "nvidia-2026-year-review",
+        "title": "Nvidia's 2026: Rubin ships, smuggling scrutiny, and a 2027 chip already teased",
+        "url": "https://euronews.com/2026/12/27/nvidia-in-2026-ai-chip-breakthroughs-growing-competition-and-what-lies-ahead-in-2027",
+        "format": "read",
+        "source": "Euronews",
+        "meta": "year-end review",
+        "gist": "Nvidia's chips kept shipping even as export rules tightened and rivals built their own silicon.",
+        "summary": "Nvidia's Rubin GPU platform has been shipping to cloud providers since mid-2026, while Huang faced a Senate hearing on smuggled chips and unveiled the next-gen Kyber Galaxy system for 2027. Major customers are increasingly building their own chips as US export scrutiny grows.",
+        "deeper": [
+          "Kyber Galaxy unveiled Dec 1 at GTC Washington, D.C.; launches 2027.",
+          "Huang told a Dec 3 Senate hearing that smuggled Nvidia chips were reaching unauthorized destinations and pledged tighter security."
+        ],
+        "related": []
+      },
+      {
+        "id": "ai-search-tools-answer-not-links",
+        "title": "YouTube: 5 AI search tools that answer instead of giving you links",
+        "url": "https://www.youtube.com/watch?v=2e-97Vq0VKo",
+        "format": "watch",
+        "source": "YouTube",
+        "meta": "Dec 2026",
+        "gist": "A builder's tour of AI search tools that skip the ten blue links and just answer.",
+        "summary": "A December roundup walks through five AI-native search tools built to answer questions directly rather than hand back a list of links to click through.",
+        "related": []
+      },
+      {
+        "id": "ai-tools-that-matter-december",
+        "title": "YouTube: 7 AI tools that actually matter right now",
+        "url": "https://www.youtube.com/watch?v=wWmdBew3cOw",
+        "format": "watch",
+        "source": "YouTube",
+        "meta": "Dec 2026",
+        "gist": "A no-hype pass through AI tools builders are actually using this month, not just talking about.",
+        "summary": "A December 2026 roundup profiles seven AI tools from across several companies that the creator argues are actually earning daily use, cutting through the usual hype cycle.",
+        "related": []
+      }
+    ]},
+    {"key": "startups", "items": [
+      {
+        "id": "yc-agents-4-million-lines",
+        "title": "YC's Jared Friedman: agents have written 4M+ lines of code across YC startups",
+        "url": "https://www.startuphub.ai/ai-news/startup-news/2026/y-combinator-says-agents-wrote-4-million-lines-in-9-months.md",
+        "format": "read",
+        "source": "StartupHub",
+        "meta": "Dec 21",
+        "gist": "Going from $0 to $2M ARR inside a YC batch is now routine, Friedman says, thanks to agents.",
+        "summary": "YC managing partner Jared Friedman says agents have written more than 4 million lines of code across YC startups in nine months, and that reaching $2M in annual revenue during the batch - unheard of a few years ago - is now common.",
+        "deeper": [
+          "Friedman says Tan, Pete Koomen and Diana Hu are shipping code themselves this year too.",
+          "Plans to expand Bookface, YC's internal founder network, into a broader platform."
+        ],
+        "related": []
+      },
+      {
+        "id": "garry-tan-taste-agents-ambition",
+        "title": "a16z: Garry Tan on taste, agents and why founders should be more ambitious",
+        "url": "https://a16z.com/podcast/garry-tan-on-taste-agents-and-founder-ambition/",
+        "format": "listen",
+        "source": "a16z Podcast",
+        "meta": "52 min · with Anish Acharya",
+        "gist": "YC's CEO argues AI rewrote the startup playbook, and founders should think bigger.",
+        "summary": "In conversation with a16z's Anish Acharya, Y Combinator CEO Garry Tan discusses how AI agents are changing what a small founding team can build, and makes the case that founders should be swinging bigger.",
+        "related": []
+      }
+    ]},
+    {"key": "business", "items": [
+      {
+        "id": "holiday-sales-best-since-2022",
+        "title": "US holiday sales post their best season since 2022, led by electronics",
+        "url": "https://www.adn.com/business-economy/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/",
+        "format": "read",
+        "source": "AP",
+        "meta": "Nov 1 - Dec 24 window",
+        "gist": "Shoppers kept spending through higher grocery bills and gas prices - just more selectively.",
+        "summary": "Mastercard SpendingPulse found US holiday retail sales rose 5.7% year-over-year, the best season since 2022, even as households faced elevated grocery and fuel costs. Electronics and software were a particular bright spot.",
+        "deeper": [
+          "Visa's Retail Spend Monitor separately put growth at 5% over its 7-week window from Nov 1.",
+          "NRF had forecast 4.2% growth for the season.",
+          "Circana: 'the defining characteristic of Holiday 2026 is not consumer restraint, but consumer selectivity.'"
+        ],
+        "related": []
+      },
+      {
+        "id": "amazon-costco-walmart-grocery-share",
+        "title": "Walmart, Costco and Amazon now take one in three grocery dollars spent",
+        "url": "https://supermarketnews.com/grocery-operations/amazon-is-at-the-heels-of-costco-for-no-2-in-market-share",
+        "format": "read",
+        "source": "Supermarket News",
+        "meta": "Dec 17",
+        "gist": "Amazon is closing in on Costco for the No. 2 spot in US grocery market share.",
+        "summary": "Walmart, Costco and Amazon together now capture more than one in three CPG dollars spent in the US - Walmart leads at 20.8%, with Costco at 8.2% and Amazon (plus Whole Foods) right behind at 8.1%. Costco just posted Q1 fiscal-2027 net sales of $74.36 billion, up 12.7%.",
+        "deeper": [
+          "Costco store visits were up 6.1% y/y in 2026 vs just 0.3% for grocery stores overall, per Placer.ai.",
+          "Costco added DoorDash and expanded its Uber tie-up but still trails Walmart and Amazon on delivery speed.",
+          "Amazon's ultrafast 'Amazon Now' delivery expanded from a few dozen communities to 300+ cities in 2026."
+        ],
+        "related": []
+      }
+    ]},
+    {"key": "wildcard", "items": [
+      {
+        "id": "why-does-nature-rhyme",
+        "title": "Why do equations from unrelated parts of physics keep looking the same?",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+        "format": "read",
+        "source": "Quanta Magazine",
+        "meta": "essay",
+        "gist": "Two trillion-fold-different physics phenomena, yet their governing equations are nearly identical.",
+        "summary": "A Quanta essay explores why equations from disparate corners of physics so often share the same form, weighing whether it's coincidence, a deep universal truth, or just how scientists build models. The clearest case may be phase transitions, where a single number governs wildly different physical systems.",
+        "deeper": [
+          "Philosopher James Weatherall: coincidence is the most plausible explanation.",
+          "Physicist Stephan Hartmann: the rhymes reflect both the world's structure and scientists' modeling choices."
+        ],
+        "related": []
+      }
+    ]}
+  ],
+  "radar": [
+    {"when": "Mon Jan 4", "what": "December ISM Manufacturing PMI"},
+    {"when": "Tue Jan 5", "what": "December ISM Services Index"},
+    {"when": "Fri Jan 8", "what": "December jobs report (nonfarm payrolls)"}
+  ]
+}
