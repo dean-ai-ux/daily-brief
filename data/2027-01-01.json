@@ -1,0 +1,160 @@
+{
+  "date": "2027-01-01",
+  "generated": "2027-01-01T06:23:46-05:00",
+  "lede": "Markets are closed for New Year's Day after 2026 ended on a down note and fresh Iran-strike headlines; strategists still expect a higher S&P 500 in 2027, AI labs keep shipping weekly, and the year's first big data point — December jobs — lands Friday.",
+  "snapshot": [
+    {"label": "S&P 500", "value": "7,265.61", "note": "Thu close · -0.90% on the day · +6.1% for 2026", "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"},
+    {"label": "Next up · Fri", "value": "Jobs report", "note": "December jobs data, 8:30am ET", "url": "https://www.money365.market/articles/fomc-meeting-dates-2027-boe-ecb-cpi-calendar"}
+  ],
+  "sections": [
+    {"key": "lead", "items": [
+      {
+        "id": "2026-close-weakest-since-2022",
+        "title": "Stocks close out 2026 down, capping the weakest year since 2022",
+        "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/",
+        "format": "read",
+        "source": "AP via WTOP",
+        "meta": "year-end wrap",
+        "gist": "S&P 500 fell 0.9% Thursday, its fourth straight losing month, even as the year finished up 6.1%.",
+        "summary": "The S&P 500 closed 2026 at 7,265.61, up about 6.1% on the year — its weakest annual gain since 2022 — after falling 0.9% in Thursday's session, the fourth consecutive monthly decline, the longest such streak since 2011. Oil and Treasury yields rose late in the day on reports Trump is weighing fresh strikes on Iran.",
+        "why": "Sets the baseline for how markets and the Fed enter 2027, and the new Iran headlines are a fresh risk worth knowing before trading resumes Monday.",
+        "deeper": [
+          "Dow fell 0.88% to 49,520.78; Nasdaq fell 0.96% to 24,493.17 in the session",
+          "S&P 500's +6.1% for 2026 follows three straight years of double-digit gains",
+          "December was the fourth consecutive losing month for the S&P, its longest monthly skid since 2011",
+          "Reports that Trump is weighing new Iran strikes pushed oil and yields higher into the close"
+        ],
+        "related": [{"title": "Reuters poll: Wall Street sees S&P 500 near 8,150–8,550 by end-2027", "url": "https://primexbt.com/news/sp-500-seen-at-8150-by-end-2027-in-reuters-poll-after-turbulent-ai-driven-weeks/"}]
+      },
+      {
+        "id": "fastco-12-trends-2027",
+        "title": "Fast Company: 12 trends that will rewrite the rules of business in 2027",
+        "url": "https://fastcompany.com/91657740/12-trends-that-will-rewrite-the-rules-of-business-in-2027-leadership-innovation-trends-leadership",
+        "format": "read",
+        "source": "Fast Company",
+        "meta": "year-ahead package",
+        "gist": "The AI fight shifts from who can create value to who can capture it, plus 11 other forces reshaping strategy.",
+        "summary": "Fast Company's year-ahead package, built on a framework from Outthinker Networks, argues decades-old optimization playbooks are losing their edge, with geopolitical fragmentation, tariffs and rising insurance costs turning former hypotheticals into real line-item costs for 2027.",
+        "why": "A useful lens for reading the year's business news as it happens rather than after the fact.",
+        "deeper": [
+          "Central claim: 2027's defining AI battle moves from building models to capturing the value they create",
+          "Flags geopolitical fragmentation, tariffs and insurance costs as newly real expenses, not tail risks",
+          "Framework sourced from Outthinker Networks' strategy map, not Fast Company's own research"
+        ]
+      }
+    ]},
+    {"key": "markets", "items": [
+      {
+        "id": "reuters-2027-sp500-outlook",
+        "title": "Every strategist in Reuters' year-end poll expects the S&P 500 to rise in 2027",
+        "url": "https://primexbt.com/news/sp-500-seen-at-8150-by-end-2027-in-reuters-poll-after-turbulent-ai-driven-weeks/",
+        "format": "read",
+        "source": "Reuters (via PrimeXBT)",
+        "gist": "Median targets cluster around 8,150–8,550, implying double-digit gains, despite AI-trade jitters.",
+        "summary": "Reuters' year-end survey of Wall Street strategists puts the median end-2027 S&P 500 target near 8,150–8,550 — double-digit upside from current levels — even as banks like JPMorgan trimmed targets and flagged a rockier first half.",
+        "deeper": [
+          "Separate Reuters surveys this month put the median between roughly 8,150 and 8,550",
+          "JPMorgan cut its target 6.1%; Jefferies cut 8.9% from a prior 9,000 call",
+          "Forward P/E has fallen to about 17.3 from roughly 22 at the start of 2026",
+          "Markets are pricing in roughly two more Fed hikes in the first half of 2027"
+        ]
+      },
+      {
+        "id": "slate-money-2026-wrap",
+        "title": "Slate Money's year-in-review: how AI, the Iran war and oil actually moved markets in 2026",
+        "url": "https://slate.com/podcasts/slate-money/2026/12/stock-market-2026-ai-iran-war-shaped-economy-oil-sam-ro",
+        "format": "listen",
+        "source": "Slate Money",
+        "meta": "year-in-review episode · guest: Sam Ro",
+        "gist": "A walkthrough of the three forces — AI spending, the Iran conflict, and oil swings — that defined 2026's market story.",
+        "summary": "Slate Money closes out the year with Sam Ro, unpacking how AI capex, the Iran war and oil-price swings drove the stock market's 2026 narrative."
+      },
+      {
+        "id": "2026-full-year-markets-recap-video",
+        "title": "A full-year walkthrough of what actually moved stocks, rates, oil and bitcoin in 2026",
+        "url": "https://www.youtube.com/watch?v=m6xt6Fc5L4Y",
+        "format": "watch",
+        "source": "YouTube",
+        "gist": "A year-end recap video ties together the AI trade, rates, energy and crypto into one timeline.",
+        "summary": "A year-end markets recap video traces the major events of 2026 across equities, interest rates, oil and bitcoin — a quick primer before trading resumes."
+      }
+    ]},
+    {"key": "ai", "items": [
+      {
+        "id": "gemini-helium-launch",
+        "title": "Google launches Gemini Helium, cutting output tokens by 40%+ for high-volume agent work",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "format": "read",
+        "source": "Google",
+        "meta": "$1.50 / $7.50 per million tokens",
+        "gist": "A new efficiency-focused model aimed at subagent orchestration and high-volume workloads.",
+        "summary": "Google launched Gemini Helium on December 18, priced at $1.50 per million input tokens and $7.50 per million output tokens, positioned for high-volume agentic work; Google says it uses 40%+ fewer output tokens than Gemini Hydrogen at its \"High\" setting.",
+        "deeper": [
+          "Targets high-volume workloads and subagent orchestration rather than raw capability",
+          "Google's own benchmark: 40%+ fewer output tokens vs. Gemini Hydrogen at High setting",
+          "Priced at $1.50/$7.50 per million input/output tokens"
+        ]
+      },
+      {
+        "id": "gpt-live-1-2-default",
+        "title": "OpenAI makes full-duplex voice-and-video the default in ChatGPT",
+        "url": "https://openai.com/blog/introducing-gpt-live",
+        "format": "read",
+        "source": "OpenAI",
+        "gist": "ChatGPT's voice mode can now watch your camera and talk back in real time, by default, for paid tiers.",
+        "summary": "OpenAI made GPT-Live-1.2 — a model that can listen, watch and speak simultaneously — the default voice model in ChatGPT and Codex for Plus, Pro, Business and Enterprise users, with live video on iOS and Android.",
+        "deeper": [
+          "Free and Go tiers get a smaller \"Quip\" variant with no live video",
+          "Developers get full-duplex video through the API",
+          "Follow-up to GPT-Live-1, which launched in July 2026"
+        ]
+      },
+      {
+        "id": "ai-coding-agent-benchmark-dec26",
+        "title": "A December leaderboard puts GitHub Copilot Fusion ahead of Claude Code and Antigravity",
+        "url": "https://www.youtube.com/watch?v=pdWmhz0Q8V4",
+        "format": "watch",
+        "source": "YouTube",
+        "meta": "creator benchmark, not an official leaderboard",
+        "gist": "One creator's December coding-agent benchmark has Copilot Fusion at 71.2%, ahead of Claude Code at 65.8%.",
+        "summary": "A December benchmark video scores GitHub Copilot Fusion at 71.2% on a coding-agent leaderboard, ahead of Claude Code (65.8%) and Antigravity (64.5%) — figures from the creator's own testing, not an independently verified leaderboard."
+      }
+    ]},
+    {"key": "startups", "items": []},
+    {"key": "business", "items": [
+      {
+        "id": "marketplace-2026-yearend-outlook",
+        "title": "Marketplace: what business leaders expect as 2026 closes out",
+        "url": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook",
+        "format": "listen",
+        "source": "Marketplace",
+        "meta": "year-end outlook episode",
+        "gist": "A look at what business leaders are bracing for as the year winds down.",
+        "summary": "Marketplace's year-end outlook episode looks at what business leaders are expecting as 2026 comes to a close."
+      },
+      {
+        "id": "walmart-strategy-thinking-gap",
+        "title": "What Walmart's stumbles teach about strategy that looks 15–30 years out",
+        "url": "https://jamaica-gleaner.com/index%2Ephp/article/business/20261223/francis-wade-what-walmarts-us20b-plunge-teaches-local-managers-about",
+        "format": "read",
+        "source": "Jamaica Gleaner",
+        "gist": "A consultant argues real strategy execution starts with a target set decades out, not quarter to quarter.",
+        "summary": "Management consultant Francis Wade uses Walmart as a case study, arguing that closing the gap between strategy and execution starts with a visionary target set 15 to 30 years out, not short-term optimization."
+      }
+    ]},
+    {"key": "wildcard", "items": [
+      {
+        "id": "smithsonian-science-2026-review",
+        "title": "Smithsonian's ten most significant science stories of 2026",
+        "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
+        "format": "read",
+        "source": "Smithsonian Magazine",
+        "gist": "A year-end countdown of 2026's biggest developments across science, from physics to biology.",
+        "summary": "Smithsonian Magazine closes out the year with its countdown of 2026's ten most significant science stories, spanning physics, biology and beyond."
+      }
+    ]}
+  ],
+  "radar": [
+    {"when": "Fri Jan 8", "what": "December jobs report, 8:30am ET — first major economic data of 2027"}
+  ]
+}
