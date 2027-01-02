@@ -1,0 +1,201 @@
+{
+  "date": "2027-01-02",
+  "generated": "2027-01-02T06:24:28-05:00",
+  "lede": "Markets are shut for the weekend after Thursday's close capped Wall Street's weakest year since 2022, but copper miners are jumping on a new US tariff that took effect Jan 1, and Anthropic says security, not speed, is its 2027 priority.",
+  "feedback_note": "No feedback collected yet — this is the first brief with an empty feedback/ folder, so nothing to learn from today.",
+  "snapshot": [
+    {"label": "S&P 500", "value": "7,265.61", "note": "Thu close · markets shut through the weekend · weakest year since 2022", "url": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/"},
+    {"label": "Copper tariff", "value": "15%", "note": "New US duty on refined copper, effective Jan 1 · FCX +15% overnight", "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"},
+    {"label": "Next up · Fri", "value": "Jobs report", "note": "December payrolls, 8:30am ET"}
+  ],
+  "sections": [
+    {"key": "lead", "items": [
+      {
+        "id": "copper-tariff-overnight",
+        "title": "Trump's new 15% copper tariff sends Freeport-McMoRan surging overnight",
+        "url": "https://www.youtube.com/watch?v=cFnSZajMsMk",
+        "format": "watch",
+        "source": "YouTube",
+        "meta": "Explainer · 15% copper tariff",
+        "gist": "A new US tariff on refined copper took effect at midnight, and miners jumped before markets even opened.",
+        "summary": "Trump signed a proclamation putting a 15% tariff on imported refined copper and copper alloys, effective 12:01am ET January 1, 2027 and rising to 30% in 2028. Freeport-McMoRan, which supplies about 70% of US refined copper, jumped roughly 15% in overnight and premarket trading.",
+        "why": "It's the first big trade-policy move of 2027 and a reminder that tariffs are still picking winners among US companies — worth knowing before markets reopen Monday.",
+        "deeper": [
+          "Freeport-McMoRan and Rio Tinto own the only two primary copper smelters in the US.",
+          "The rate can be paused or adjusted for countries that strike a trade deal with the US by January 1, 2028.",
+          "Freeport reports Q4 earnings on January 21 — a first real test of how the tariff plays out.",
+          "It lands right as the S&P 500 just closed out its weakest year since 2022."
+        ],
+        "related": [
+          {"title": "24/7 Wall St.: Trump's tariff flipped copper's whole year in one night", "url": "https://247wallst.com/investing/2026/12/31/trumps-tariff-flipped-coppers-whole-year-in-one-night/"},
+          {"title": "Nation Thailand: Trump signs proclamation on copper tariff", "url": "https://www.nationthailand.com/news/world/40075276"}
+        ]
+      },
+      {
+        "id": "anthropic-security-2027",
+        "title": "Anthropic's Amodei: security, not speed, is 2027's top priority",
+        "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+        "format": "read",
+        "source": "TheNextWeb",
+        "meta": "4 min read",
+        "gist": "Dario Amodei says Anthropic will slow model development if that's what better security requires.",
+        "summary": "Anthropic CEO Dario Amodei said on December 30 that security will be the company's top priority in 2027, even if it slows model development, and that the company has been reallocating top capabilities staff to security work over the past few months.",
+        "why": "A deliberate slowdown from the lab Dean follows most closely would be a real shift from the 2026 release pace — worth watching for what it means for Claude's roadmap this year.",
+        "deeper": [
+          "Amodei said Anthropic is 'broadly supportive' of laws tying AI compute access to security standards.",
+          "In November, Amodei said pretraining for Anthropic's next model would be delayed at least six weeks, to January 2027.",
+          "Anthropic says it wasn't compromised in the attacks that reportedly prompted the shift; few details on the attacks have been disclosed.",
+          "No Claude release delay or new developer requirement was announced alongside the statement."
+        ],
+        "related": [
+          {"title": "Anthropic's Frontier Safety Roadmap", "url": "https://anthropic.com/responsible-scaling-policy/roadmap"}
+        ]
+      }
+    ]},
+    {"key": "markets", "items": [
+      {
+        "id": "dollar-forecast-2027-split",
+        "title": "Wall Street is split on the dollar for 2027",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/dollar-may-wrong-foot-bears-again-2027-investors-say",
+        "format": "read",
+        "source": "Reuters via Kitco",
+        "meta": "5 min read",
+        "gist": "A Reuters poll leans toward a weaker dollar by year-end, but plenty of strategists expect it to hold up.",
+        "summary": "A late-November Reuters poll of FX forecasters expects the dollar to weaken by the end of 2027, with the euro rising to $1.14 from about $1.07. Other strategists, citing resilient US growth and a comparatively hawkish Fed, think the dollar holds up better than the bears expect.",
+        "deeper": [
+          "Nearly 80% of poll respondents said the dollar is more likely to top their three-month forecasts than fall short.",
+          "The bearish case leans on a 'Goldilocks' scenario: inflation eases and the AI boom cools without a broader market shock."
+        ]
+      },
+      {
+        "id": "oil-2027-outlook-split",
+        "title": "2027 oil forecasts range from the $50s to the $90s",
+        "url": "https://www.businesstoday.com.my/2026/12/22/marc-ratings-sees-brent-crude-averaging-us80-us90-in-2027-as-global-supply-recovers/",
+        "format": "read",
+        "source": "Business Today",
+        "meta": "4 min read",
+        "gist": "Analysts can't agree on whether 2027 brings an oil glut or a rebound.",
+        "summary": "MARC Ratings expects Brent crude to average $80-90 in 2027 as supply recovers, while other forecasters (BMI, the EIA, Oxford's energy institute) see prices anywhere from the low $50s to the low $80s, with several flagging a growing supply surplus.",
+        "deeper": [
+          "BMI's most bearish case has Brent falling to $50-60 if OPEC+ prioritizes market share over price.",
+          "OPEC's own outlook expects demand growth of roughly 1.3 million barrels a day in 2027."
+        ]
+      },
+      {
+        "id": "odd-lots-mehrling-tribute",
+        "title": "Odd Lots remembers monetary economist Perry Mehrling",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
+        "format": "listen",
+        "source": "Odd Lots",
+        "meta": "Bloomberg · tribute episode",
+        "gist": "A tribute episode on what his work still explains about money markets.",
+        "summary": "Odd Lots looks back at economist Perry Mehrling, who died unexpectedly in October, and revisits what his work on shadow banking and money markets still explains about how the financial system actually functions."
+      }
+    ]},
+    {"key": "ai", "items": [
+      {
+        "id": "openai-retires-gpt4o",
+        "title": "OpenAI sets January 14 shutdown for GPT-4o and GPT-4.1 in the API",
+        "url": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+        "format": "read",
+        "source": "OpenAI",
+        "meta": "3 min read",
+        "gist": "Developers have about two weeks left before GPT-4o and GPT-4.1 leave the API for good.",
+        "summary": "OpenAI's deprecations page confirms GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini retire from the API on January 14, 2027, with gpt-6-luna listed as the replacement. New fine-tuning jobs on those models stop January 6; ChatGPT users aren't affected.",
+        "deeper": [
+          "OpenAI notified developers of the cutoff back in October, about three months' notice.",
+          "The change applies to the API only, not to ChatGPT."
+        ]
+      },
+      {
+        "id": "willison-2026-in-llms",
+        "title": "Simon Willison's 2026 in LLMs: 'the year of tools in a loop'",
+        "url": "https://simonwillison.net/2027/jan/1/2026-in-llms/",
+        "format": "read",
+        "source": "Simon Willison",
+        "meta": "Year in review",
+        "gist": "A year-end roundup of what actually changed in AI models and agents in 2026, Karpathy quotes included.",
+        "summary": "Willison's year-in-review names 2026 the year coding agents running tools in a loop went from flaky to genuinely useful, citing Andrej Karpathy's own account of the shift — from mostly manual coding in November 2025 to roughly 80% agent-driven by early 2026.",
+        "deeper": [
+          "Willison points to reinforcement learning from verifiable rewards as 2025's key training advance feeding into 2026's agent gains.",
+          "Karpathy is quoted calling the shift a 'net huge improvement' despite plenty of 'AI hype productivity theater.'"
+        ]
+      },
+      {
+        "id": "river-ai-2-66t-model",
+        "title": "A four-person startup shipped a 2.66-trillion-parameter open AI model",
+        "url": "https://www.youtube.com/watch?v=Bc1BFYGnim8",
+        "format": "watch",
+        "source": "YouTube",
+        "meta": "River-1-Base walkthrough",
+        "gist": "An xAI co-founder's new startup open-sourced a frontier-scale base model built in 60 days.",
+        "summary": "River AI, led by xAI co-founder Igor Babuschkin, released River-1-Base: a 2.66-trillion-parameter mixture-of-experts open-weight model with a 1-million-token context window, which the four-person team says it trained in 60 days on 2,304 Nvidia GB300 GPUs.",
+        "deeper": [
+          "It's a pretrained base checkpoint, not yet instruction-tuned for chat.",
+          "Weights are on Hugging Face under a custom River Open Model License that permits commercial use.",
+          "River hasn't published benchmark comparisons, so its claim of beating other open models isn't independently verified yet.",
+          "River AI previously raised about $1.1 billion to build 'user-owned' personal AI agents."
+        ]
+      }
+    ]},
+    {"key": "startups", "items": []},
+    {"key": "business", "items": [
+      {
+        "id": "strategy-mstr-pauses-bitcoin",
+        "title": "Strategy's CEO admits the company bought too much Bitcoin",
+        "url": "https://247wallst.com/investing/2026/12/31/michael-saylors-strategy-paused-its-bitcoin-buying-to-repurchase-preferred-stock-today-mstr-is-climbing-6-as-bitcoin-rebounds",
+        "format": "read",
+        "source": "24/7 Wall St.",
+        "meta": "4 min read",
+        "gist": "Strategy paused its weekly Bitcoin buying and bought back preferred shares instead.",
+        "summary": "Strategy (MSTR) paused its Bitcoin purchases for the week ended December 27 — after eight straight weekly buys — to instead repurchase preferred shares. CEO Phong Le acknowledged the company should have bought less Bitcoin with money raised from selling preferred stock.",
+        "why": "A public company openly admitting it overcommitted to one strategy, with a real balance-sheet consequence attached.",
+        "deeper": [
+          "Analysts flag $3.64 billion of Strategy's $4.78 billion cash pile as earmarked for preferred dividends and debt interest.",
+          "Le says the company isn't facing a 'doom crisis.'"
+        ]
+      },
+      {
+        "id": "comcast-layoffs-plan",
+        "title": "Comcast reportedly plans large-scale layoffs across cable, broadband and wireless",
+        "url": "https://ceoeconomy.com/article/comcast-plans-large-scale-layoffs-across-cable-broadband-and-wireless",
+        "format": "read",
+        "source": "CEO Economy",
+        "meta": "3 min read",
+        "gist": "Job cuts are expected to roll out over the coming weeks as Comcast restructures.",
+        "summary": "Comcast is reportedly planning large-scale layoffs across its cable, broadband and wireless units, according to people familiar with the matter, with cuts expected to roll out over the coming weeks. The report surfaced around December 30."
+      },
+      {
+        "id": "odd-lots-lina-khan-ai-regulation",
+        "title": "Lina Khan on the right way to regulate AI",
+        "url": "https://www.bloomberg.com/news/audio/2026-12-14/odd-lots-lina-khan-on-the-right-way-to-regulate-ai-podcast",
+        "format": "listen",
+        "source": "Odd Lots",
+        "meta": "Bloomberg · recorded live at City Winery",
+        "gist": "The former FTC chair lays out how she'd approach AI antitrust and regulation.",
+        "summary": "Former FTC chair Lina Khan joins Odd Lots, recorded live at City Winery, to talk through how she thinks AI companies and AI-driven markets should be regulated."
+      }
+    ]},
+    {"key": "wildcard", "items": [
+      {
+        "id": "egypt-royal-sacrifice-skulls",
+        "title": "Forensic tests suggest ancient Egyptians sacrificed servants when kings died",
+        "url": "https://www.sciencefocus.com/news/some-very-creepy-secrets-of-ancient-egypts-human-sacrifices-have-been-uncovered",
+        "format": "read",
+        "source": "BBC Science Focus",
+        "meta": "5 min read",
+        "gist": "Nearly 4 in 10 skulls from beside Egypt's first royal tombs show signs of a fatal blow to the head.",
+        "summary": "A forensic re-examination of 46 skulls buried beside Egypt's First Dynasty royal tombs, first excavated in the 1920s, found 18 with cranial trauma consistent with 'retainer sacrifice' — killing royal household members to follow their king into the afterlife.",
+        "deeper": [
+          "The original 1920s excavator, Flinders Petrie, suspected sacrifice from the burial pattern but found no wounds with the tools available then.",
+          "The fracture patterns don't match the mace kings are often shown wielding, so the exact method is still unclear.",
+          "Researchers caution the findings don't prove everyone buried nearby was sacrificed."
+        ]
+      }
+    ]}
+  ],
+  "radar": [
+    {"when": "Wed Jan 6", "what": "CES 2027 opens in Las Vegas"},
+    {"when": "Fri Jan 8", "what": "December jobs report, 8:30am ET"}
+  ]
+}
